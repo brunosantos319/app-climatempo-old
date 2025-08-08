@@ -1,0 +1,16 @@
+{
+  "pt_BR": [
+    {
+      "label": "Masculino",
+      "value": "male"
+    },
+    {
+      "label": "Feminino",
+      "value": "female"
+    },
+    {
+      "label": "Não binário",
+      "value": "non-binary"
+    }
+  ]
+}

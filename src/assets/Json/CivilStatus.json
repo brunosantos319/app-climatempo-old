@@ -1,0 +1,16 @@
+{
+  "pt_BR": [
+    {
+      "label": "Solteiro",
+      "value": "single"
+    },
+    {
+      "label": "Casado",
+      "value": "married"
+    },
+    {
+      "label": "Viúvo",
+      "value": "widower"
+    }
+  ]
+}

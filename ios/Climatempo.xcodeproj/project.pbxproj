@@ -1,0 +1,1483 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		13B07FBC1A68108700A75B9A /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.m */; };
+		13B07FBD1A68108700A75B9A /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB11A68108700A75B9A /* LaunchScreen.xib */; };
+		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		7D1A3968247D47930004F1F5 /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7D3261CC24607BAC00A20A8D /* UserNotifications.framework */; };
+		7D1A396B247D47950004F1F5 /* UserNotificationsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7D3261CE24607BAC00A20A8D /* UserNotificationsUI.framework */; };
+		7D2A808924D30DD90027D76F /* File.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D2A808824D30DD90027D76F /* File.swift */; };
+		7D3261BB2460716000A20A8D /* NotificationService.m in Sources */ = {isa = PBXBuildFile; fileRef = 7D3261BA2460716000A20A8D /* NotificationService.m */; };
+		7D3261C32460723A00A20A8D /* MDMNotificationService.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 7D3261B72460716000A20A8D /* MDMNotificationService.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7D3261E924607DAC00A20A8D /* NotificationViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7D3261E824607DAC00A20A8D /* NotificationViewController.m */; };
+		7D3261EC24607DAC00A20A8D /* MainInterface.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7D3261EA24607DAC00A20A8D /* MainInterface.storyboard */; };
+		7D3261F024607DAC00A20A8D /* MDMNotificationContent.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 7D3261E324607DAC00A20A8D /* MDMNotificationContent.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7D8874F023CC997300B61126 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 7D8874EF23CC997300B61126 /* GoogleService-Info.plist */; };
+		7D9DF57F25E7CE3300218BDC /* AppTrackingTransparency.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7D9DF57E25E7CE3300218BDC /* AppTrackingTransparency.framework */; };
+		7DD80E09246DD93400ADCFC8 /* ViewController.h in Sources */ = {isa = PBXBuildFile; fileRef = 7DD80E08246DD93400ADCFC8 /* ViewController.h */; };
+		7DD80E0B246DD9D100ADCFC8 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7DD80E0A246DD9D100ADCFC8 /* ViewController.m */; };
+		7DE5686223D876BA00D3DA35 /* NotificationCenter.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7DE5686123D876BA00D3DA35 /* NotificationCenter.framework */; };
+		7DE5686623D876BA00D3DA35 /* TodayViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7DE5686523D876BA00D3DA35 /* TodayViewController.m */; };
+		7DE5686923D876BA00D3DA35 /* MainInterface.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5686723D876BA00D3DA35 /* MainInterface.storyboard */; };
+		7DE5686D23D876BA00D3DA35 /* ForecastWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 7DE5686023D876BA00D3DA35 /* ForecastWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7DE5694423D8834100D3DA35 /* 5.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693223D8834000D3DA35 /* 5.png */; };
+		7DE5694523D8834100D3DA35 /* 5.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693223D8834000D3DA35 /* 5.png */; };
+		7DE5694623D8834100D3DA35 /* 4n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693323D8834000D3DA35 /* 4n.png */; };
+		7DE5694723D8834100D3DA35 /* 4n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693323D8834000D3DA35 /* 4n.png */; };
+		7DE5694823D8834100D3DA35 /* 4tn.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693423D8834000D3DA35 /* 4tn.png */; };
+		7DE5694923D8834100D3DA35 /* 4tn.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693423D8834000D3DA35 /* 4tn.png */; };
+		7DE5694A23D8834100D3DA35 /* 4.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693523D8834000D3DA35 /* 4.png */; };
+		7DE5694B23D8834100D3DA35 /* 4.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693523D8834000D3DA35 /* 4.png */; };
+		7DE5694C23D8834100D3DA35 /* 1.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693623D8834000D3DA35 /* 1.png */; };
+		7DE5694D23D8834100D3DA35 /* 1.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693623D8834000D3DA35 /* 1.png */; };
+		7DE5694E23D8834100D3DA35 /* 4rn.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693723D8834000D3DA35 /* 4rn.png */; };
+		7DE5694F23D8834100D3DA35 /* 4rn.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693723D8834000D3DA35 /* 4rn.png */; };
+		7DE5695023D8834100D3DA35 /* 2r.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693823D8834000D3DA35 /* 2r.png */; };
+		7DE5695123D8834100D3DA35 /* 2r.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693823D8834000D3DA35 /* 2r.png */; };
+		7DE5695223D8834100D3DA35 /* 1n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693923D8834000D3DA35 /* 1n.png */; };
+		7DE5695323D8834100D3DA35 /* 1n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693923D8834000D3DA35 /* 1n.png */; };
+		7DE5695423D8834100D3DA35 /* 3tm.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693A23D8834000D3DA35 /* 3tm.png */; };
+		7DE5695523D8834100D3DA35 /* 3tm.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693A23D8834000D3DA35 /* 3tm.png */; };
+		7DE5695623D8834100D3DA35 /* 2.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693B23D8834000D3DA35 /* 2.png */; };
+		7DE5695723D8834100D3DA35 /* 2.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693B23D8834000D3DA35 /* 2.png */; };
+		7DE5695823D8834100D3DA35 /* 2rn.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693C23D8834100D3DA35 /* 2rn.png */; };
+		7DE5695923D8834100D3DA35 /* 2rn.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693C23D8834100D3DA35 /* 2rn.png */; };
+		7DE5695A23D8834100D3DA35 /* 4t.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693D23D8834100D3DA35 /* 4t.png */; };
+		7DE5695B23D8834100D3DA35 /* 4t.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693D23D8834100D3DA35 /* 4t.png */; };
+		7DE5695C23D8834100D3DA35 /* 6.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693E23D8834100D3DA35 /* 6.png */; };
+		7DE5695D23D8834100D3DA35 /* 6.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693E23D8834100D3DA35 /* 6.png */; };
+		7DE5695E23D8834100D3DA35 /* 4r.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693F23D8834100D3DA35 /* 4r.png */; };
+		7DE5695F23D8834100D3DA35 /* 4r.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5693F23D8834100D3DA35 /* 4r.png */; };
+		7DE5696023D8834100D3DA35 /* 3n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5694023D8834100D3DA35 /* 3n.png */; };
+		7DE5696123D8834100D3DA35 /* 3n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5694023D8834100D3DA35 /* 3n.png */; };
+		7DE5696223D8834100D3DA35 /* 2n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5694123D8834100D3DA35 /* 2n.png */; };
+		7DE5696323D8834100D3DA35 /* 2n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5694123D8834100D3DA35 /* 2n.png */; };
+		7DE5696423D8834100D3DA35 /* 3.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5694223D8834100D3DA35 /* 3.png */; };
+		7DE5696523D8834100D3DA35 /* 3.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5694223D8834100D3DA35 /* 3.png */; };
+		7DE5696623D8834100D3DA35 /* 5n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5694323D8834100D3DA35 /* 5n.png */; };
+		7DE5696723D8834100D3DA35 /* 5n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5694323D8834100D3DA35 /* 5n.png */; };
+		7DE5696F23D8835300D3DA35 /* 9.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5696823D8835200D3DA35 /* 9.png */; };
+		7DE5697023D8835300D3DA35 /* 9.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5696823D8835200D3DA35 /* 9.png */; };
+		7DE5697123D8835300D3DA35 /* 6n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5696923D8835200D3DA35 /* 6n.png */; };
+		7DE5697223D8835300D3DA35 /* 6n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5696923D8835200D3DA35 /* 6n.png */; };
+		7DE5697323D8835300D3DA35 /* 7.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5696A23D8835200D3DA35 /* 7.png */; };
+		7DE5697423D8835300D3DA35 /* 7.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5696A23D8835200D3DA35 /* 7.png */; };
+		7DE5697523D8835300D3DA35 /* 7n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5696B23D8835200D3DA35 /* 7n.png */; };
+		7DE5697623D8835300D3DA35 /* 7n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5696B23D8835200D3DA35 /* 7n.png */; };
+		7DE5697723D8835300D3DA35 /* 8n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5696C23D8835200D3DA35 /* 8n.png */; };
+		7DE5697823D8835300D3DA35 /* 8n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5696C23D8835200D3DA35 /* 8n.png */; };
+		7DE5697923D8835300D3DA35 /* 9n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5696D23D8835200D3DA35 /* 9n.png */; };
+		7DE5697A23D8835300D3DA35 /* 9n.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5696D23D8835200D3DA35 /* 9n.png */; };
+		7DE5697B23D8835300D3DA35 /* 8.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5696E23D8835300D3DA35 /* 8.png */; };
+		7DE5697C23D8835300D3DA35 /* 8.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DE5696E23D8835300D3DA35 /* 8.png */; };
+		7DE8DC95248ACD25008C5AD6 /* Roboto-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7DE8DC90248ACD24008C5AD6 /* Roboto-Regular.ttf */; };
+		7DE8DC96248ACD25008C5AD6 /* Climatempo.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7DE8DC91248ACD24008C5AD6 /* Climatempo.ttf */; };
+		7DE8DC97248ACD25008C5AD6 /* Roboto-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7DE8DC92248ACD24008C5AD6 /* Roboto-Light.ttf */; };
+		7DE8DC98248ACD25008C5AD6 /* Roboto-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7DE8DC93248ACD25008C5AD6 /* Roboto-Medium.ttf */; };
+		7DE8DC99248ACD25008C5AD6 /* Roboto-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7DE8DC94248ACD25008C5AD6 /* Roboto-Bold.ttf */; };
+		7DE8DC9B248AD420008C5AD6 /* OpenSans-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7DE8DC9A248AD41F008C5AD6 /* OpenSans-Light.ttf */; };
+		A0E4ADBFE7B5102BBC35BCFA /* libPods-Climatempo.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 94E42FABA3C31BD5B99DEB07 /* libPods-Climatempo.a */; };
+		CB46316E1458CF138EFDD9CB /* libPods-MDMNotificationService.a in Frameworks */ = {isa = PBXBuildFile; fileRef = FC37F1E2CC85620A099583B4 /* libPods-MDMNotificationService.a */; };
+		D4140192E9FD0C4FCC4F1145 /* libPods-MDMNotificationContent.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5544EB0C157CAB18F95354D9 /* libPods-MDMNotificationContent.a */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7D3261C42460723A00A20A8D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7D3261B62460716000A20A8D;
+			remoteInfo = MDMNotificationService;
+		};
+		7D3261EE24607DAC00A20A8D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7D3261E224607DAC00A20A8D;
+			remoteInfo = MDMNotificationContent;
+		};
+		7DE5686B23D876BA00D3DA35 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7DE5685F23D876BA00D3DA35;
+			remoteInfo = ForecastWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7DE5686E23D876BA00D3DA35 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				7D3261C32460723A00A20A8D /* MDMNotificationService.appex in Embed App Extensions */,
+				7DE5686D23D876BA00D3DA35 /* ForecastWidget.appex in Embed App Extensions */,
+				7D3261F024607DAC00A20A8D /* MDMNotificationContent.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0CA9FEF0A0D902036F7F59C2 /* Pods-MDMNotificationService.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MDMNotificationService.debug.xcconfig"; path = "Target Support Files/Pods-MDMNotificationService/Pods-MDMNotificationService.debug.xcconfig"; sourceTree = "<group>"; };
+		1185DDDAF8B8797BD3304BB3 /* Pods-Climatempo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Climatempo.debug.xcconfig"; path = "Target Support Files/Pods-Climatempo/Pods-Climatempo.debug.xcconfig"; sourceTree = "<group>"; };
+		13B07F961A680F5B00A75B9A /* Climatempo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Climatempo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		13B07FAF1A68108700A75B9A /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = Climatempo/AppDelegate.h; sourceTree = "<group>"; };
+		13B07FB01A68108700A75B9A /* AppDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = AppDelegate.m; path = Climatempo/AppDelegate.m; sourceTree = "<group>"; };
+		13B07FB21A68108700A75B9A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/LaunchScreen.xib; sourceTree = "<group>"; };
+		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = Climatempo/Images.xcassets; sourceTree = "<group>"; };
+		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = Climatempo/Info.plist; sourceTree = "<group>"; };
+		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = Climatempo/main.m; sourceTree = "<group>"; };
+		32150931775FEFD342EFADF7 /* Pods-MDMNotificationService.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MDMNotificationService.release.xcconfig"; path = "Target Support Files/Pods-MDMNotificationService/Pods-MDMNotificationService.release.xcconfig"; sourceTree = "<group>"; };
+		4E89D06E3E3EB4D001DD6518 /* Pods-MDMNotificationContent.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MDMNotificationContent.release.xcconfig"; path = "Target Support Files/Pods-MDMNotificationContent/Pods-MDMNotificationContent.release.xcconfig"; sourceTree = "<group>"; };
+		5544EB0C157CAB18F95354D9 /* libPods-MDMNotificationContent.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-MDMNotificationContent.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D25C95523CCC84D003559F9 /* Climatempo.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = Climatempo.entitlements; path = Climatempo/Climatempo.entitlements; sourceTree = "<group>"; };
+		7D2A808724D30DD80027D76F /* Climatempo-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Climatempo-Bridging-Header.h"; sourceTree = "<group>"; };
+		7D2A808824D30DD90027D76F /* File.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = File.swift; sourceTree = "<group>"; };
+		7D3261B72460716000A20A8D /* MDMNotificationService.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MDMNotificationService.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D3261B92460716000A20A8D /* NotificationService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NotificationService.h; sourceTree = "<group>"; };
+		7D3261BA2460716000A20A8D /* NotificationService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NotificationService.m; sourceTree = "<group>"; };
+		7D3261BC2460716000A20A8D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7D3261C62460725400A20A8D /* MDMNotificationService.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MDMNotificationService.entitlements; sourceTree = "<group>"; };
+		7D3261CC24607BAC00A20A8D /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
+		7D3261CE24607BAC00A20A8D /* UserNotificationsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotificationsUI.framework; path = System/Library/Frameworks/UserNotificationsUI.framework; sourceTree = SDKROOT; };
+		7D3261E324607DAC00A20A8D /* MDMNotificationContent.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MDMNotificationContent.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D3261E724607DAC00A20A8D /* NotificationViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NotificationViewController.h; sourceTree = "<group>"; };
+		7D3261E824607DAC00A20A8D /* NotificationViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NotificationViewController.m; sourceTree = "<group>"; };
+		7D3261EB24607DAC00A20A8D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/MainInterface.storyboard; sourceTree = "<group>"; };
+		7D3261ED24607DAC00A20A8D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7D3261F424607DC300A20A8D /* MDMNotificationContent.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MDMNotificationContent.entitlements; sourceTree = "<group>"; };
+		7D8874EF23CC997300B61126 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = "GoogleService-Info.plist"; path = "Climatempo/GoogleService-Info.plist"; sourceTree = "<group>"; };
+		7D9DF57E25E7CE3300218BDC /* AppTrackingTransparency.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppTrackingTransparency.framework; path = System/Library/Frameworks/AppTrackingTransparency.framework; sourceTree = SDKROOT; };
+		7DD80E08246DD93400ADCFC8 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ViewController.h; path = Climatempo/ViewController.h; sourceTree = "<group>"; };
+		7DD80E0A246DD9D100ADCFC8 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ViewController.m; path = Climatempo/ViewController.m; sourceTree = "<group>"; };
+		7DE4617526152A0800E815AB /* libFBSDKCoreKit.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libFBSDKCoreKit.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		7DE4617626152A0800E815AB /* libFBSDKLoginKit.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libFBSDKLoginKit.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		7DE4617726152A0800E815AB /* libFBSDKShareKit.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libFBSDKShareKit.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		7DE4617826152A0800E815AB /* libreact-native-fbsdk.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = "libreact-native-fbsdk.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7DE5686023D876BA00D3DA35 /* ForecastWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ForecastWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		7DE5686123D876BA00D3DA35 /* NotificationCenter.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NotificationCenter.framework; path = System/Library/Frameworks/NotificationCenter.framework; sourceTree = SDKROOT; };
+		7DE5686423D876BA00D3DA35 /* TodayViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TodayViewController.h; sourceTree = "<group>"; };
+		7DE5686523D876BA00D3DA35 /* TodayViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TodayViewController.m; sourceTree = "<group>"; };
+		7DE5686823D876BA00D3DA35 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/MainInterface.storyboard; sourceTree = "<group>"; };
+		7DE5686A23D876BA00D3DA35 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7DE5687223D8797700D3DA35 /* ForecastWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ForecastWidget.entitlements; sourceTree = "<group>"; };
+		7DE5693223D8834000D3DA35 /* 5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 5.png; sourceTree = "<group>"; };
+		7DE5693323D8834000D3DA35 /* 4n.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 4n.png; sourceTree = "<group>"; };
+		7DE5693423D8834000D3DA35 /* 4tn.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 4tn.png; sourceTree = "<group>"; };
+		7DE5693523D8834000D3DA35 /* 4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 4.png; sourceTree = "<group>"; };
+		7DE5693623D8834000D3DA35 /* 1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 1.png; sourceTree = "<group>"; };
+		7DE5693723D8834000D3DA35 /* 4rn.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 4rn.png; sourceTree = "<group>"; };
+		7DE5693823D8834000D3DA35 /* 2r.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 2r.png; sourceTree = "<group>"; };
+		7DE5693923D8834000D3DA35 /* 1n.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 1n.png; sourceTree = "<group>"; };
+		7DE5693A23D8834000D3DA35 /* 3tm.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 3tm.png; sourceTree = "<group>"; };
+		7DE5693B23D8834000D3DA35 /* 2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 2.png; sourceTree = "<group>"; };
+		7DE5693C23D8834100D3DA35 /* 2rn.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 2rn.png; sourceTree = "<group>"; };
+		7DE5693D23D8834100D3DA35 /* 4t.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 4t.png; sourceTree = "<group>"; };
+		7DE5693E23D8834100D3DA35 /* 6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 6.png; sourceTree = "<group>"; };
+		7DE5693F23D8834100D3DA35 /* 4r.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 4r.png; sourceTree = "<group>"; };
+		7DE5694023D8834100D3DA35 /* 3n.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 3n.png; sourceTree = "<group>"; };
+		7DE5694123D8834100D3DA35 /* 2n.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 2n.png; sourceTree = "<group>"; };
+		7DE5694223D8834100D3DA35 /* 3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 3.png; sourceTree = "<group>"; };
+		7DE5694323D8834100D3DA35 /* 5n.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 5n.png; sourceTree = "<group>"; };
+		7DE5696823D8835200D3DA35 /* 9.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 9.png; sourceTree = "<group>"; };
+		7DE5696923D8835200D3DA35 /* 6n.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 6n.png; sourceTree = "<group>"; };
+		7DE5696A23D8835200D3DA35 /* 7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 7.png; sourceTree = "<group>"; };
+		7DE5696B23D8835200D3DA35 /* 7n.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 7n.png; sourceTree = "<group>"; };
+		7DE5696C23D8835200D3DA35 /* 8n.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 8n.png; sourceTree = "<group>"; };
+		7DE5696D23D8835200D3DA35 /* 9n.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 9n.png; sourceTree = "<group>"; };
+		7DE5696E23D8835300D3DA35 /* 8.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 8.png; sourceTree = "<group>"; };
+		7DE8DC90248ACD24008C5AD6 /* Roboto-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-Regular.ttf"; sourceTree = "<group>"; };
+		7DE8DC91248ACD24008C5AD6 /* Climatempo.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Climatempo.ttf; sourceTree = "<group>"; };
+		7DE8DC92248ACD24008C5AD6 /* Roboto-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-Light.ttf"; sourceTree = "<group>"; };
+		7DE8DC93248ACD25008C5AD6 /* Roboto-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-Medium.ttf"; sourceTree = "<group>"; };
+		7DE8DC94248ACD25008C5AD6 /* Roboto-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-Bold.ttf"; sourceTree = "<group>"; };
+		7DE8DC9A248AD41F008C5AD6 /* OpenSans-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "OpenSans-Light.ttf"; sourceTree = "<group>"; };
+		94E42FABA3C31BD5B99DEB07 /* libPods-Climatempo.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Climatempo.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0167A1DEEE6B670CFC43E51 /* Pods-MDMNotificationContent.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MDMNotificationContent.debug.xcconfig"; path = "Target Support Files/Pods-MDMNotificationContent/Pods-MDMNotificationContent.debug.xcconfig"; sourceTree = "<group>"; };
+		C8610FECBE24BAD4896BBF6B /* Pods-Climatempo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Climatempo.release.xcconfig"; path = "Target Support Files/Pods-Climatempo/Pods-Climatempo.release.xcconfig"; sourceTree = "<group>"; };
+		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		FC37F1E2CC85620A099583B4 /* libPods-MDMNotificationService.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-MDMNotificationService.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		13B07F8C1A680F5B00A75B9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D9DF57F25E7CE3300218BDC /* AppTrackingTransparency.framework in Frameworks */,
+				A0E4ADBFE7B5102BBC35BCFA /* libPods-Climatempo.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D3261B42460716000A20A8D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CB46316E1458CF138EFDD9CB /* libPods-MDMNotificationService.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D3261E024607DAC00A20A8D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D1A396B247D47950004F1F5 /* UserNotificationsUI.framework in Frameworks */,
+				7D1A3968247D47930004F1F5 /* UserNotifications.framework in Frameworks */,
+				D4140192E9FD0C4FCC4F1145 /* libPods-MDMNotificationContent.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DE5685D23D876BA00D3DA35 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7DE5686223D876BA00D3DA35 /* NotificationCenter.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		13B07FAE1A68108700A75B9A /* Climatempo */ = {
+			isa = PBXGroup;
+			children = (
+				7DE8DC8F248ACCA1008C5AD6 /* fonts */,
+				7DE5693123D8831300D3DA35 /* icons */,
+				7D25C95523CCC84D003559F9 /* Climatempo.entitlements */,
+				7D8874EF23CC997300B61126 /* GoogleService-Info.plist */,
+				13B07FAF1A68108700A75B9A /* AppDelegate.h */,
+				13B07FB01A68108700A75B9A /* AppDelegate.m */,
+				13B07FB51A68108700A75B9A /* Images.xcassets */,
+				13B07FB61A68108700A75B9A /* Info.plist */,
+				13B07FB11A68108700A75B9A /* LaunchScreen.xib */,
+				13B07FB71A68108700A75B9A /* main.m */,
+				7DD80E08246DD93400ADCFC8 /* ViewController.h */,
+				7DD80E0A246DD9D100ADCFC8 /* ViewController.m */,
+			);
+			name = Climatempo;
+			sourceTree = "<group>";
+		};
+		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7DE4617526152A0800E815AB /* libFBSDKCoreKit.a */,
+				7DE4617626152A0800E815AB /* libFBSDKLoginKit.a */,
+				7DE4617726152A0800E815AB /* libFBSDKShareKit.a */,
+				7DE4617826152A0800E815AB /* libreact-native-fbsdk.a */,
+				7D9DF57E25E7CE3300218BDC /* AppTrackingTransparency.framework */,
+				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
+				7DE5686123D876BA00D3DA35 /* NotificationCenter.framework */,
+				7D3261CC24607BAC00A20A8D /* UserNotifications.framework */,
+				7D3261CE24607BAC00A20A8D /* UserNotificationsUI.framework */,
+				94E42FABA3C31BD5B99DEB07 /* libPods-Climatempo.a */,
+				5544EB0C157CAB18F95354D9 /* libPods-MDMNotificationContent.a */,
+				FC37F1E2CC85620A099583B4 /* libPods-MDMNotificationService.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		7D3261B82460716000A20A8D /* MDMNotificationService */ = {
+			isa = PBXGroup;
+			children = (
+				7D3261C62460725400A20A8D /* MDMNotificationService.entitlements */,
+				7D3261B92460716000A20A8D /* NotificationService.h */,
+				7D3261BA2460716000A20A8D /* NotificationService.m */,
+				7D3261BC2460716000A20A8D /* Info.plist */,
+			);
+			path = MDMNotificationService;
+			sourceTree = "<group>";
+		};
+		7D3261E624607DAC00A20A8D /* MDMNotificationContent */ = {
+			isa = PBXGroup;
+			children = (
+				7D3261F424607DC300A20A8D /* MDMNotificationContent.entitlements */,
+				7D3261E724607DAC00A20A8D /* NotificationViewController.h */,
+				7D3261E824607DAC00A20A8D /* NotificationViewController.m */,
+				7D3261EA24607DAC00A20A8D /* MainInterface.storyboard */,
+				7D3261ED24607DAC00A20A8D /* Info.plist */,
+			);
+			path = MDMNotificationContent;
+			sourceTree = "<group>";
+		};
+		7DE5686323D876BA00D3DA35 /* ForecastWidget */ = {
+			isa = PBXGroup;
+			children = (
+				7DE5687223D8797700D3DA35 /* ForecastWidget.entitlements */,
+				7DE5686423D876BA00D3DA35 /* TodayViewController.h */,
+				7DE5686523D876BA00D3DA35 /* TodayViewController.m */,
+				7DE5686723D876BA00D3DA35 /* MainInterface.storyboard */,
+				7DE5686A23D876BA00D3DA35 /* Info.plist */,
+			);
+			path = ForecastWidget;
+			sourceTree = "<group>";
+		};
+		7DE5693123D8831300D3DA35 /* icons */ = {
+			isa = PBXGroup;
+			children = (
+				7DE5696923D8835200D3DA35 /* 6n.png */,
+				7DE5696A23D8835200D3DA35 /* 7.png */,
+				7DE5696B23D8835200D3DA35 /* 7n.png */,
+				7DE5696E23D8835300D3DA35 /* 8.png */,
+				7DE5696C23D8835200D3DA35 /* 8n.png */,
+				7DE5696823D8835200D3DA35 /* 9.png */,
+				7DE5696D23D8835200D3DA35 /* 9n.png */,
+				7DE5693623D8834000D3DA35 /* 1.png */,
+				7DE5693923D8834000D3DA35 /* 1n.png */,
+				7DE5693B23D8834000D3DA35 /* 2.png */,
+				7DE5694123D8834100D3DA35 /* 2n.png */,
+				7DE5693823D8834000D3DA35 /* 2r.png */,
+				7DE5693C23D8834100D3DA35 /* 2rn.png */,
+				7DE5694223D8834100D3DA35 /* 3.png */,
+				7DE5694023D8834100D3DA35 /* 3n.png */,
+				7DE5693A23D8834000D3DA35 /* 3tm.png */,
+				7DE5693523D8834000D3DA35 /* 4.png */,
+				7DE5693323D8834000D3DA35 /* 4n.png */,
+				7DE5693F23D8834100D3DA35 /* 4r.png */,
+				7DE5693723D8834000D3DA35 /* 4rn.png */,
+				7DE5693D23D8834100D3DA35 /* 4t.png */,
+				7DE5693423D8834000D3DA35 /* 4tn.png */,
+				7DE5693223D8834000D3DA35 /* 5.png */,
+				7DE5694323D8834100D3DA35 /* 5n.png */,
+				7DE5693E23D8834100D3DA35 /* 6.png */,
+			);
+			path = icons;
+			sourceTree = "<group>";
+		};
+		7DE8DC8F248ACCA1008C5AD6 /* fonts */ = {
+			isa = PBXGroup;
+			children = (
+				7DE8DC9A248AD41F008C5AD6 /* OpenSans-Light.ttf */,
+				7DE8DC91248ACD24008C5AD6 /* Climatempo.ttf */,
+				7DE8DC94248ACD25008C5AD6 /* Roboto-Bold.ttf */,
+				7DE8DC92248ACD24008C5AD6 /* Roboto-Light.ttf */,
+				7DE8DC93248ACD25008C5AD6 /* Roboto-Medium.ttf */,
+				7DE8DC90248ACD24008C5AD6 /* Roboto-Regular.ttf */,
+			);
+			path = fonts;
+			sourceTree = "<group>";
+		};
+		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Libraries;
+			sourceTree = "<group>";
+		};
+		83CBB9F61A601CBA00E9B192 = {
+			isa = PBXGroup;
+			children = (
+				7D2A808824D30DD90027D76F /* File.swift */,
+				13B07FAE1A68108700A75B9A /* Climatempo */,
+				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				7DE5686323D876BA00D3DA35 /* ForecastWidget */,
+				7D3261B82460716000A20A8D /* MDMNotificationService */,
+				7D3261E624607DAC00A20A8D /* MDMNotificationContent */,
+				83CBBA001A601CBA00E9B192 /* Products */,
+				2D16E6871FA4F8E400B85C8A /* Frameworks */,
+				BB6CAF7C8141432EA28AC80A /* Pods */,
+				7D2A808724D30DD80027D76F /* Climatempo-Bridging-Header.h */,
+			);
+			indentWidth = 2;
+			sourceTree = "<group>";
+			tabWidth = 2;
+			usesTabs = 0;
+		};
+		83CBBA001A601CBA00E9B192 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				13B07F961A680F5B00A75B9A /* Climatempo.app */,
+				7DE5686023D876BA00D3DA35 /* ForecastWidget.appex */,
+				7D3261B72460716000A20A8D /* MDMNotificationService.appex */,
+				7D3261E324607DAC00A20A8D /* MDMNotificationContent.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BB6CAF7C8141432EA28AC80A /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				1185DDDAF8B8797BD3304BB3 /* Pods-Climatempo.debug.xcconfig */,
+				C8610FECBE24BAD4896BBF6B /* Pods-Climatempo.release.xcconfig */,
+				A0167A1DEEE6B670CFC43E51 /* Pods-MDMNotificationContent.debug.xcconfig */,
+				4E89D06E3E3EB4D001DD6518 /* Pods-MDMNotificationContent.release.xcconfig */,
+				0CA9FEF0A0D902036F7F59C2 /* Pods-MDMNotificationService.debug.xcconfig */,
+				32150931775FEFD342EFADF7 /* Pods-MDMNotificationService.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		13B07F861A680F5B00A75B9A /* Climatempo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "Climatempo" */;
+			buildPhases = (
+				8D2534294296AD497200D153 /* [CP] Check Pods Manifest.lock */,
+				FD10A7F022414F080027D42C /* Start Packager */,
+				13B07F871A680F5B00A75B9A /* Sources */,
+				13B07F8C1A680F5B00A75B9A /* Frameworks */,
+				13B07F8E1A680F5B00A75B9A /* Resources */,
+				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
+				7DE5686E23D876BA00D3DA35 /* Embed App Extensions */,
+				7F6EE0153ACD3F9824481915 /* [CP] Embed Pods Frameworks */,
+				FAD50D1E95391B65BC8B8C9B /* [CP] Copy Pods Resources */,
+				558CA62C904337091EF6CBC0 /* [CP-User] [RNFB] Core Configuration */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7DE5686C23D876BA00D3DA35 /* PBXTargetDependency */,
+				7D3261C52460723A00A20A8D /* PBXTargetDependency */,
+				7D3261EF24607DAC00A20A8D /* PBXTargetDependency */,
+			);
+			name = Climatempo;
+			productName = Climatempo;
+			productReference = 13B07F961A680F5B00A75B9A /* Climatempo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7D3261B62460716000A20A8D /* MDMNotificationService */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7D3261C02460716000A20A8D /* Build configuration list for PBXNativeTarget "MDMNotificationService" */;
+			buildPhases = (
+				C94C75A4285076A61060BFDD /* [CP] Check Pods Manifest.lock */,
+				7D3261B32460716000A20A8D /* Sources */,
+				7D3261B42460716000A20A8D /* Frameworks */,
+				7D3261B52460716000A20A8D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MDMNotificationService;
+			productName = MDMNotificationService;
+			productReference = 7D3261B72460716000A20A8D /* MDMNotificationService.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		7D3261E224607DAC00A20A8D /* MDMNotificationContent */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7D3261F124607DAC00A20A8D /* Build configuration list for PBXNativeTarget "MDMNotificationContent" */;
+			buildPhases = (
+				5F29FBD92F5CCA72B3DF1F98 /* [CP] Check Pods Manifest.lock */,
+				7D3261DF24607DAC00A20A8D /* Sources */,
+				7D3261E024607DAC00A20A8D /* Frameworks */,
+				7D3261E124607DAC00A20A8D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MDMNotificationContent;
+			productName = MDMNotificationContent;
+			productReference = 7D3261E324607DAC00A20A8D /* MDMNotificationContent.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		7DE5685F23D876BA00D3DA35 /* ForecastWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7DE5687123D876BA00D3DA35 /* Build configuration list for PBXNativeTarget "ForecastWidget" */;
+			buildPhases = (
+				7DE5685C23D876BA00D3DA35 /* Sources */,
+				7DE5685D23D876BA00D3DA35 /* Frameworks */,
+				7DE5685E23D876BA00D3DA35 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ForecastWidget;
+			productName = ForecastWidget;
+			productReference = 7DE5686023D876BA00D3DA35 /* ForecastWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83CBB9F71A601CBA00E9B192 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				DefaultBuildSystemTypeForWorkspace = Original;
+				LastUpgradeCheck = 0940;
+				ORGANIZATIONNAME = Facebook;
+				TargetAttributes = {
+					13B07F861A680F5B00A75B9A = {
+						DevelopmentTeam = UA3EG2U32F;
+						LastSwiftMigration = 1160;
+						ProvisioningStyle = Automatic;
+					};
+					7D3261B62460716000A20A8D = {
+						CreatedOnToolsVersion = 11.4.1;
+						DevelopmentTeam = UA3EG2U32F;
+						ProvisioningStyle = Automatic;
+					};
+					7D3261E224607DAC00A20A8D = {
+						CreatedOnToolsVersion = 11.4.1;
+						DevelopmentTeam = UA3EG2U32F;
+						ProvisioningStyle = Automatic;
+					};
+					7DE5685F23D876BA00D3DA35 = {
+						CreatedOnToolsVersion = 11.3.1;
+						DevelopmentTeam = UA3EG2U32F;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "Climatempo" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				English,
+				en,
+				Base,
+			);
+			mainGroup = 83CBB9F61A601CBA00E9B192;
+			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				13B07F861A680F5B00A75B9A /* Climatempo */,
+				7DE5685F23D876BA00D3DA35 /* ForecastWidget */,
+				7D3261B62460716000A20A8D /* MDMNotificationService */,
+				7D3261E224607DAC00A20A8D /* MDMNotificationContent */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		13B07F8E1A680F5B00A75B9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7DE5697523D8835300D3DA35 /* 7n.png in Resources */,
+				7DE5696623D8834100D3DA35 /* 5n.png in Resources */,
+				7DE5695223D8834100D3DA35 /* 1n.png in Resources */,
+				7DE5697323D8835300D3DA35 /* 7.png in Resources */,
+				7DE8DC9B248AD420008C5AD6 /* OpenSans-Light.ttf in Resources */,
+				7DE5696023D8834100D3DA35 /* 3n.png in Resources */,
+				7DE8DC95248ACD25008C5AD6 /* Roboto-Regular.ttf in Resources */,
+				7DE5695A23D8834100D3DA35 /* 4t.png in Resources */,
+				7DE5694E23D8834100D3DA35 /* 4rn.png in Resources */,
+				7DE5697723D8835300D3DA35 /* 8n.png in Resources */,
+				7DE8DC97248ACD25008C5AD6 /* Roboto-Light.ttf in Resources */,
+				7DE5697123D8835300D3DA35 /* 6n.png in Resources */,
+				7DE5695623D8834100D3DA35 /* 2.png in Resources */,
+				7DE5696223D8834100D3DA35 /* 2n.png in Resources */,
+				7DE5696F23D8835300D3DA35 /* 9.png in Resources */,
+				7DE5695823D8834100D3DA35 /* 2rn.png in Resources */,
+				7DE5695E23D8834100D3DA35 /* 4r.png in Resources */,
+				7DE8DC98248ACD25008C5AD6 /* Roboto-Medium.ttf in Resources */,
+				7DE5694C23D8834100D3DA35 /* 1.png in Resources */,
+				7DE5695C23D8834100D3DA35 /* 6.png in Resources */,
+				7DE5695023D8834100D3DA35 /* 2r.png in Resources */,
+				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				7DE5696423D8834100D3DA35 /* 3.png in Resources */,
+				7DE5694423D8834100D3DA35 /* 5.png in Resources */,
+				7DE5695423D8834100D3DA35 /* 3tm.png in Resources */,
+				7DE5694623D8834100D3DA35 /* 4n.png in Resources */,
+				7DE5694A23D8834100D3DA35 /* 4.png in Resources */,
+				7DE8DC99248ACD25008C5AD6 /* Roboto-Bold.ttf in Resources */,
+				7DE5697923D8835300D3DA35 /* 9n.png in Resources */,
+				7DE8DC96248ACD25008C5AD6 /* Climatempo.ttf in Resources */,
+				13B07FBD1A68108700A75B9A /* LaunchScreen.xib in Resources */,
+				7D8874F023CC997300B61126 /* GoogleService-Info.plist in Resources */,
+				7DE5697B23D8835300D3DA35 /* 8.png in Resources */,
+				7DE5694823D8834100D3DA35 /* 4tn.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D3261B52460716000A20A8D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D3261E124607DAC00A20A8D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D3261EC24607DAC00A20A8D /* MainInterface.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DE5685E23D876BA00D3DA35 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7DE5697623D8835300D3DA35 /* 7n.png in Resources */,
+				7DE5695D23D8834100D3DA35 /* 6.png in Resources */,
+				7DE5695B23D8834100D3DA35 /* 4t.png in Resources */,
+				7DE5695923D8834100D3DA35 /* 2rn.png in Resources */,
+				7DE5696523D8834100D3DA35 /* 3.png in Resources */,
+				7DE5695723D8834100D3DA35 /* 2.png in Resources */,
+				7DE5694923D8834100D3DA35 /* 4tn.png in Resources */,
+				7DE5697823D8835300D3DA35 /* 8n.png in Resources */,
+				7DE5695F23D8834100D3DA35 /* 4r.png in Resources */,
+				7DE5694723D8834100D3DA35 /* 4n.png in Resources */,
+				7DE5694F23D8834100D3DA35 /* 4rn.png in Resources */,
+				7DE5686923D876BA00D3DA35 /* MainInterface.storyboard in Resources */,
+				7DE5696323D8834100D3DA35 /* 2n.png in Resources */,
+				7DE5697423D8835300D3DA35 /* 7.png in Resources */,
+				7DE5696723D8834100D3DA35 /* 5n.png in Resources */,
+				7DE5694D23D8834100D3DA35 /* 1.png in Resources */,
+				7DE5697023D8835300D3DA35 /* 9.png in Resources */,
+				7DE5696123D8834100D3DA35 /* 3n.png in Resources */,
+				7DE5695123D8834100D3DA35 /* 2r.png in Resources */,
+				7DE5695523D8834100D3DA35 /* 3tm.png in Resources */,
+				7DE5697A23D8835300D3DA35 /* 9n.png in Resources */,
+				7DE5695323D8834100D3DA35 /* 1n.png in Resources */,
+				7DE5697C23D8835300D3DA35 /* 8.png in Resources */,
+				7DE5694B23D8834100D3DA35 /* 4.png in Resources */,
+				7DE5694523D8834100D3DA35 /* 5.png in Resources */,
+				7DE5697223D8835300D3DA35 /* 6n.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export NODE_BINARY=node\n../node_modules/react-native/scripts/react-native-xcode.sh\n";
+		};
+		558CA62C904337091EF6CBC0 /* [CP-User] [RNFB] Core Configuration */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/$(BUILT_PRODUCTS_DIR)/$(INFOPLIST_PATH)",
+			);
+			name = "[CP-User] [RNFB] Core Configuration";
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "#!/usr/bin/env bash\n#\n# Copyright (c) 2016-present Invertase Limited & Contributors\n#\n# Licensed under the Apache License, Version 2.0 (the \"License\");\n# you may not use this library except in compliance with the License.\n# You may obtain a copy of the License at\n#\n#   http://www.apache.org/licenses/LICENSE-2.0\n#\n# Unless required by applicable law or agreed to in writing, software\n# distributed under the License is distributed on an \"AS IS\" BASIS,\n# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n# See the License for the specific language governing permissions and\n# limitations under the License.\n#\nset -e\n\n_MAX_LOOKUPS=2;\n_SEARCH_RESULT=''\n_RN_ROOT_EXISTS=''\n_CURRENT_LOOKUPS=1\n_JSON_ROOT=\"'react-native'\"\n_JSON_FILE_NAME='firebase.json'\n_JSON_OUTPUT_BASE64='e30=' # { }\n_CURRENT_SEARCH_DIR=${PROJECT_DIR}\n_PLIST_BUDDY=/usr/libexec/PlistBuddy\n_TARGET_PLIST=\"${BUILT_PRODUCTS_DIR}/${INFOPLIST_PATH}\"\n_DSYM_PLIST=\"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Info.plist\"\n\n# plist arrays\n_PLIST_ENTRY_KEYS=()\n_PLIST_ENTRY_TYPES=()\n_PLIST_ENTRY_VALUES=()\n\nfunction setPlistValue {\n  echo \"info:      setting plist entry '$1' of type '$2' in file '$4'\"\n  ${_PLIST_BUDDY} -c \"Add :$1 $2 '$3'\" $4 || echo \"info:      '$1' already exists\"\n}\n\nfunction getFirebaseJsonKeyValue () {\n  if [[ ${_RN_ROOT_EXISTS} ]]; then\n    ruby -e \"require 'rubygems';require 'json'; output=JSON.parse('$1'); puts output[$_JSON_ROOT]['$2']\"\n  else\n    echo \"\"\n  fi;\n}\n\nfunction jsonBoolToYesNo () {\n  if [[ $1 == \"false\" ]]; then\n    echo \"NO\"\n  elif [[ $1 == \"true\" ]]; then\n    echo \"YES\"\n  else echo \"NO\"\n  fi\n}\n\necho \"info: -> RNFB build script started\"\necho \"info: 1) Locating ${_JSON_FILE_NAME} file:\"\n\nif [[ -z ${_CURRENT_SEARCH_DIR} ]]; then\n  _CURRENT_SEARCH_DIR=$(pwd)\nfi;\n\nwhile true; do\n  _CURRENT_SEARCH_DIR=$(dirname \"$_CURRENT_SEARCH_DIR\")\n  if [[ \"$_CURRENT_SEARCH_DIR\" == \"/\" ]] || [[ ${_CURRENT_LOOKUPS} -gt ${_MAX_LOOKUPS} ]]; then break; fi;\n  echo \"info:      ($_CURRENT_LOOKUPS of $_MAX_LOOKUPS) Searching in '$_CURRENT_SEARCH_DIR' for a ${_JSON_FILE_NAME} file.\"\n  _SEARCH_RESULT=$(find \"$_CURRENT_SEARCH_DIR\" -maxdepth 2 -name ${_JSON_FILE_NAME} -print | head -n 1)\n  if [[ ${_SEARCH_RESULT} ]]; then\n    echo \"info:      ${_JSON_FILE_NAME} found at $_SEARCH_RESULT\"\n    break;\n  fi;\n  _CURRENT_LOOKUPS=$((_CURRENT_LOOKUPS+1))\ndone\n\nif [[ ${_SEARCH_RESULT} ]]; then\n  _JSON_OUTPUT_RAW=$(cat \"${_SEARCH_RESULT}\")\n  _RN_ROOT_EXISTS=$(ruby -e \"require 'rubygems';require 'json'; output=JSON.parse('$_JSON_OUTPUT_RAW'); puts output[$_JSON_ROOT]\" || echo '')\n\n  if [[ ${_RN_ROOT_EXISTS} ]]; then\n    _JSON_OUTPUT_BASE64=$(python -c 'import json,sys,base64;print(base64.b64encode(json.dumps(json.loads(open('\"'${_SEARCH_RESULT}'\"').read())['${_JSON_ROOT}'])))' || echo \"e30=\")\n  fi\n\n  _PLIST_ENTRY_KEYS+=(\"firebase_json_raw\")\n  _PLIST_ENTRY_TYPES+=(\"string\")\n  _PLIST_ENTRY_VALUES+=(\"$_JSON_OUTPUT_BASE64\")\n\n  # config.analytics_auto_collection_enabled\n  _ANALYTICS_AUTO_COLLECTION=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_auto_collection_enabled\")\n  if [[ $_ANALYTICS_AUTO_COLLECTION ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FIREBASE_ANALYTICS_COLLECTION_ENABLED\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_AUTO_COLLECTION\")\")\n  fi\n\n  # config.perf_auto_collection_enabled\n  _PERF_AUTO_COLLECTION=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"perf_auto_collection_enabled\")\n  if [[ $_PERF_AUTO_COLLECTION ]]; then\n    _PLIST_ENTRY_KEYS+=(\"firebase_performance_collection_enabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_PERF_AUTO_COLLECTION\")\")\n  fi\n\n  # config.messaging_auto_init_enabled\n  _MESSAGING_AUTO_INIT=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"messaging_auto_init_enabled\")\n  if [[ $_MESSAGING_AUTO_INIT ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FirebaseMessagingAutoInitEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_MESSAGING_AUTO_INIT\")\")\n  fi\n\n  # config.crashlytics_disable_auto_disabler - undocumented for now - mainly for debugging, document if becomes useful\n  _CRASHLYTICS_AUTO_DISABLE_ENABLED=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"crashlytics_disable_auto_disabler\")\n  if [[ $_CRASHLYTICS_AUTO_DISABLE_ENABLED == \"true\" ]]; then\n    echo \"Disabled Crashlytics auto disabler.\" # do nothing\n  else\n    _PLIST_ENTRY_KEYS+=(\"FirebaseCrashlyticsCollectionEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"NO\")\n  fi\n\n  # config.admob_delay_app_measurement_init\n  _ADMOB_DELAY_APP_MEASUREMENT=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"admob_delay_app_measurement_init\")\n  if [[ $_ADMOB_DELAY_APP_MEASUREMENT == \"true\" ]]; then\n    _PLIST_ENTRY_KEYS+=(\"GADDelayAppMeasurementInit\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"YES\")\n  fi\n\n  # config.admob_ios_app_id\n  _ADMOB_IOS_APP_ID=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"admob_ios_app_id\")\n  if [[ $_ADMOB_IOS_APP_ID ]]; then\n    _PLIST_ENTRY_KEYS+=(\"GADApplicationIdentifier\")\n    _PLIST_ENTRY_TYPES+=(\"string\")\n    _PLIST_ENTRY_VALUES+=(\"$_ADMOB_IOS_APP_ID\")\n  fi\nelse\n  _PLIST_ENTRY_KEYS+=(\"firebase_json_raw\")\n  _PLIST_ENTRY_TYPES+=(\"string\")\n  _PLIST_ENTRY_VALUES+=(\"$_JSON_OUTPUT_BASE64\")\n  echo \"warning:   A firebase.json file was not found, whilst this file is optional it is recommended to include it to configure firebase services in React Native Firebase.\"\nfi;\n\necho \"info: 2) Injecting Info.plist entries: \"\n\n# Log out the keys we're adding\nfor i in \"${!_PLIST_ENTRY_KEYS[@]}\"; do\n  echo \"    ->  $i) ${_PLIST_ENTRY_KEYS[$i]}\" \"${_PLIST_ENTRY_TYPES[$i]}\" \"${_PLIST_ENTRY_VALUES[$i]}\"\ndone\n\nfor plist in \"${_TARGET_PLIST}\" \"${_DSYM_PLIST}\" ; do\n  if [[ -f \"${plist}\" ]]; then\n\n    # paths with spaces break the call to setPlistValue. temporarily modify\n    # the shell internal field separator variable (IFS), which normally\n    # includes spaces, to consist only of line breaks\n    oldifs=$IFS\n    IFS=\"\n\"\n\n    for i in \"${!_PLIST_ENTRY_KEYS[@]}\"; do\n      setPlistValue \"${_PLIST_ENTRY_KEYS[$i]}\" \"${_PLIST_ENTRY_TYPES[$i]}\" \"${_PLIST_ENTRY_VALUES[$i]}\" \"${plist}\"\n    done\n\n    # restore the original internal field separator value\n    IFS=$oldifs\n  else\n    echo \"warning:   A Info.plist build output file was not found (${plist})\"\n  fi\ndone\n\necho \"info: <- RNFB build script finished\"\n";
+		};
+		5F29FBD92F5CCA72B3DF1F98 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-MDMNotificationContent-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		7F6EE0153ACD3F9824481915 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Climatempo/Pods-Climatempo-frameworks.sh",
+				"${PODS_ROOT}/MDMAppBehavior/MDMAppBehavior.framework",
+				"${PODS_ROOT}/MDMCore/MDMCore.framework",
+				"${PODS_ROOT}/MDMGeoBehavior/MDMGeoBehavior.framework",
+				"${PODS_ROOT}/MDMNotification/MDMNotification.framework",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputPaths = (
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/MDMAppBehavior.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/MDMCore.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/MDMGeoBehavior.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/MDMNotification.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Climatempo/Pods-Climatempo-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		8D2534294296AD497200D153 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Climatempo-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C94C75A4285076A61060BFDD /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-MDMNotificationService-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		FAD50D1E95391B65BC8B8C9B /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Climatempo/Pods-Climatempo-resources.sh",
+				"${PODS_ROOT}/GoogleSignIn/Resources/GoogleSignIn.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/PersonalizedAdConsent/PersonalizedAdConsent.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/RNImageCropPicker/QBImagePicker.bundle",
+				"${PODS_ROOT}/../../node_modules/react-native-vector-icons/Fonts/AntDesign.ttf",
+				"${PODS_ROOT}/../../node_modules/react-native-vector-icons/Fonts/Entypo.ttf",
+				"${PODS_ROOT}/../../node_modules/react-native-vector-icons/Fonts/EvilIcons.ttf",
+				"${PODS_ROOT}/../../node_modules/react-native-vector-icons/Fonts/Feather.ttf",
+				"${PODS_ROOT}/../../node_modules/react-native-vector-icons/Fonts/FontAwesome.ttf",
+				"${PODS_ROOT}/../../node_modules/react-native-vector-icons/Fonts/FontAwesome5_Brands.ttf",
+				"${PODS_ROOT}/../../node_modules/react-native-vector-icons/Fonts/FontAwesome5_Regular.ttf",
+				"${PODS_ROOT}/../../node_modules/react-native-vector-icons/Fonts/FontAwesome5_Solid.ttf",
+				"${PODS_ROOT}/../../node_modules/react-native-vector-icons/Fonts/Fontisto.ttf",
+				"${PODS_ROOT}/../../node_modules/react-native-vector-icons/Fonts/Foundation.ttf",
+				"${PODS_ROOT}/../../node_modules/react-native-vector-icons/Fonts/Ionicons.ttf",
+				"${PODS_ROOT}/../../node_modules/react-native-vector-icons/Fonts/MaterialCommunityIcons.ttf",
+				"${PODS_ROOT}/../../node_modules/react-native-vector-icons/Fonts/MaterialIcons.ttf",
+				"${PODS_ROOT}/../../node_modules/react-native-vector-icons/Fonts/Octicons.ttf",
+				"${PODS_ROOT}/../../node_modules/react-native-vector-icons/Fonts/SimpleLineIcons.ttf",
+				"${PODS_ROOT}/../../node_modules/react-native-vector-icons/Fonts/Zocial.ttf",
+				"${PODS_CONFIGURATION_BUILD_DIR}/React-Core/AccessibilityResources.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/TOCropViewController/TOCropViewControllerBundle.bundle",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputPaths = (
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/GoogleSignIn.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/PersonalizedAdConsent.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/QBImagePicker.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/AntDesign.ttf",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Entypo.ttf",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/EvilIcons.ttf",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Feather.ttf",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/FontAwesome.ttf",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/FontAwesome5_Brands.ttf",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/FontAwesome5_Regular.ttf",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/FontAwesome5_Solid.ttf",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Fontisto.ttf",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Foundation.ttf",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Ionicons.ttf",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/MaterialCommunityIcons.ttf",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/MaterialIcons.ttf",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Octicons.ttf",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/SimpleLineIcons.ttf",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Zocial.ttf",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/AccessibilityResources.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/TOCropViewControllerBundle.bundle",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Climatempo/Pods-Climatempo-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		FD10A7F022414F080027D42C /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export RCT_METRO_PORT=\"${RCT_METRO_PORT:=8081}\"\necho \"export RCT_METRO_PORT=${RCT_METRO_PORT}\" > \"${SRCROOT}/../node_modules/react-native/scripts/.packager.env\"\nif [ -z \"${RCT_NO_LAUNCH_PACKAGER+xxx}\" ] ; then\n  if nc -w 5 -z localhost ${RCT_METRO_PORT} ; then\n    if ! curl -s \"http://localhost:${RCT_METRO_PORT}/status\" | grep -q \"packager-status:running\" ; then\n      echo \"Port ${RCT_METRO_PORT} already in use, packager is either not running or not running correctly\"\n      exit 2\n    fi\n  else\n    open \"$SRCROOT/../node_modules/react-native/scripts/launchPackager.command\" || echo \"Can't start packager automatically\"\n  fi\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		13B07F871A680F5B00A75B9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D2A808924D30DD90027D76F /* File.swift in Sources */,
+				7DD80E09246DD93400ADCFC8 /* ViewController.h in Sources */,
+				13B07FBC1A68108700A75B9A /* AppDelegate.m in Sources */,
+				7DD80E0B246DD9D100ADCFC8 /* ViewController.m in Sources */,
+				13B07FC11A68108700A75B9A /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D3261B32460716000A20A8D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D3261BB2460716000A20A8D /* NotificationService.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D3261DF24607DAC00A20A8D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D3261E924607DAC00A20A8D /* NotificationViewController.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DE5685C23D876BA00D3DA35 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7DE5686623D876BA00D3DA35 /* TodayViewController.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7D3261C52460723A00A20A8D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7D3261B62460716000A20A8D /* MDMNotificationService */;
+			targetProxy = 7D3261C42460723A00A20A8D /* PBXContainerItemProxy */;
+		};
+		7D3261EF24607DAC00A20A8D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7D3261E224607DAC00A20A8D /* MDMNotificationContent */;
+			targetProxy = 7D3261EE24607DAC00A20A8D /* PBXContainerItemProxy */;
+		};
+		7DE5686C23D876BA00D3DA35 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7DE5685F23D876BA00D3DA35 /* ForecastWidget */;
+			targetProxy = 7DE5686B23D876BA00D3DA35 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		13B07FB11A68108700A75B9A /* LaunchScreen.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				13B07FB21A68108700A75B9A /* Base */,
+			);
+			name = LaunchScreen.xib;
+			path = Climatempo;
+			sourceTree = "<group>";
+		};
+		7D3261EA24607DAC00A20A8D /* MainInterface.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				7D3261EB24607DAC00A20A8D /* Base */,
+			);
+			name = MainInterface.storyboard;
+			sourceTree = "<group>";
+		};
+		7DE5686723D876BA00D3DA35 /* MainInterface.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				7DE5686823D876BA00D3DA35 /* Base */,
+			);
+			name = MainInterface.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		13B07F941A680F5B00A75B9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1185DDDAF8B8797BD3304BB3 /* Pods-Climatempo.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Climatempo/Climatempo.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 275;
+				DEAD_CODE_STRIPPING = NO;
+				DEVELOPMENT_TEAM = UA3EG2U32F;
+				ENABLE_TESTABILITY = NO;
+				EXCLUDED_ARCHS = "";
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"${PODS_ROOT}/Headers/Public\"",
+					"\"${PODS_ROOT}/Headers/Public/AppAuth\"",
+					"\"${PODS_ROOT}/Headers/Public/BVLinearGradient\"",
+					"\"${PODS_ROOT}/Headers/Public/DoubleConversion\"",
+					"\"${PODS_ROOT}/Headers/Public/FBLazyVector\"",
+					"\"${PODS_ROOT}/Headers/Public/FBReactNativeSpec\"",
+					"\"${PODS_ROOT}/Headers/Public/Firebase\"",
+					"\"${PODS_ROOT}/Headers/Public/FirebaseABTesting\"",
+					"\"${PODS_ROOT}/Headers/Public/FirebaseCore\"",
+					"\"${PODS_ROOT}/Headers/Public/FirebaseCoreDiagnostics\"",
+					"\"${PODS_ROOT}/Headers/Public/FirebaseInstallations\"",
+					"\"${PODS_ROOT}/Headers/Public/FirebaseInstanceID\"",
+					"\"${PODS_ROOT}/Headers/Public/FirebaseMessaging\"",
+					"\"${PODS_ROOT}/Headers/Public/FirebaseRemoteConfig\"",
+					"\"${PODS_ROOT}/Headers/Public/GTMAppAuth\"",
+					"\"${PODS_ROOT}/Headers/Public/GTMSessionFetcher\"",
+					"\"${PODS_ROOT}/Headers/Public/GoogleDataTransport\"",
+					"\"${PODS_ROOT}/Headers/Public/GoogleUtilities\"",
+					"\"${PODS_ROOT}/Headers/Public/Permission-LocationAlways\"",
+					"\"${PODS_ROOT}/Headers/Public/Permission-LocationWhenInUse\"",
+					"\"${PODS_ROOT}/Headers/Public/PersonalizedAdConsent\"",
+					"\"${PODS_ROOT}/Headers/Public/PromisesObjC\"",
+					"\"${PODS_ROOT}/Headers/Public/RCT-Folly\"",
+					"\"${PODS_ROOT}/Headers/Public/RCTRequired\"",
+					"\"${PODS_ROOT}/Headers/Public/RCTTypeSafety\"",
+					"\"${PODS_ROOT}/Headers/Public/RNAppleAuthentication\"",
+					"\"${PODS_ROOT}/Headers/Public/RNCAsyncStorage\"",
+					"\"${PODS_ROOT}/Headers/Public/RNCPushNotificationIOS\"",
+					"\"${PODS_ROOT}/Headers/Public/RNDeviceInfo\"",
+					"\"${PODS_ROOT}/Headers/Public/RNFBAdMob\"",
+					"\"${PODS_ROOT}/Headers/Public/RNFBAnalytics\"",
+					"\"${PODS_ROOT}/Headers/Public/RNFBApp\"",
+					"\"${PODS_ROOT}/Headers/Public/RNFBMessaging\"",
+					"\"${PODS_ROOT}/Headers/Public/RNFBRemoteConfig\"",
+					"\"${PODS_ROOT}/Headers/Public/RNGestureHandler\"",
+					"\"${PODS_ROOT}/Headers/Public/RNGoogleSignin\"",
+					"\"${PODS_ROOT}/Headers/Public/RNImageCropPicker\"",
+					"\"${PODS_ROOT}/Headers/Public/RNLocalize\"",
+					"\"${PODS_ROOT}/Headers/Public/RNPermissions\"",
+					"\"${PODS_ROOT}/Headers/Public/RNReanimated\"",
+					"\"${PODS_ROOT}/Headers/Public/RNSVG\"",
+					"\"${PODS_ROOT}/Headers/Public/RNVectorIcons\"",
+					"\"${PODS_ROOT}/Headers/Public/React-Core\"",
+					"\"${PODS_ROOT}/Headers/Public/React-RCTBlob\"",
+					"\"${PODS_ROOT}/Headers/Public/React-RCTText\"",
+					"\"${PODS_ROOT}/Headers/Public/React-callinvoker\"",
+					"\"${PODS_ROOT}/Headers/Public/React-cxxreact\"",
+					"\"${PODS_ROOT}/Headers/Public/React-jsi\"",
+					"\"${PODS_ROOT}/Headers/Public/React-jsiexecutor\"",
+					"\"${PODS_ROOT}/Headers/Public/React-jsinspector\"",
+					"\"${PODS_ROOT}/Headers/Public/React-perflogger\"",
+					"\"${PODS_ROOT}/Headers/Public/React-runtimeexecutor\"",
+					"\"${PODS_ROOT}/Headers/Public/ReactCommon\"",
+					"\"${PODS_ROOT}/Headers/Public/ReactNativeNavigation\"",
+					"\"${PODS_ROOT}/Headers/Public/TOCropViewController\"",
+					"\"${PODS_ROOT}/Headers/Public/Yoga\"",
+					"\"${PODS_ROOT}/Headers/Public/glog\"",
+					"\"${PODS_ROOT}/Headers/Public/jail-monkey\"",
+					"\"${PODS_ROOT}/Headers/Public/nanopb\"",
+					"\"${PODS_ROOT}/Headers/Public/react-native-fbsdk\"",
+					"\"${PODS_ROOT}/Headers/Public/react-native-geolocation\"",
+					"\"${PODS_ROOT}/Headers/Public/react-native-geolocation-service\"",
+					"\"${PODS_ROOT}/Headers/Public/react-native-slider\"",
+					"\"${PODS_ROOT}/Headers/Public/react-native-version-check\"",
+					"\"${PODS_ROOT}/Headers/Public/react-native-webview\"",
+					"\"${PODS_ROOT}/Headers/Public/toolbar-android\"",
+					"${PODS_ROOT}/Firebase/CoreOnly/Sources",
+					"\"${PODS_TARGET_SRCROOT}/Sources/FBLPromises/include\"",
+					"\"$(PODS_ROOT)/boost-for-react-native\"",
+					"\"${PODS_ROOT}/Headers/Public/FBSDKCoreKit/FBSDKCoreKit\\\"\n \"$(PODS_ROOT)/Headers/Private/React-Core\" \"${PODS_ROOT}/Headers/Public/Facebook-iOS-SDK/FacebookSDK\\\"",
+					"\"${PODS_ROOT}/Headers/Public/FBSDKCoreKit\\\"\n \"${PODS_ROOT}/Headers/Public/Facebook-iOS-SDK\\\"\n\"${PODS_ROOT}/Headers/Public/Facebook-iOS-SDK\\\"\n\"${PODS_ROOT}/Headers/Public/Facebook-iOS-SDK\\\"\n",
+				);
+				INFOPLIST_FILE = Climatempo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 6.0.75;
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.mobmidia.climatempo;
+				PRODUCT_NAME = Climatempo;
+				SWIFT_OBJC_BRIDGING_HEADER = "Climatempo-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VALIDATE_WORKSPACE = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		13B07F951A680F5B00A75B9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C8610FECBE24BAD4896BBF6B /* Pods-Climatempo.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Climatempo/Climatempo.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 275;
+				DEVELOPMENT_TEAM = UA3EG2U32F;
+				ENABLE_TESTABILITY = YES;
+				EXCLUDED_ARCHS = "";
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"${PODS_ROOT}/Headers/Public\"",
+					"\"${PODS_ROOT}/Headers/Public/AppAuth\"",
+					"\"${PODS_ROOT}/Headers/Public/BVLinearGradient\"",
+					"\"${PODS_ROOT}/Headers/Public/DoubleConversion\"",
+					"\"${PODS_ROOT}/Headers/Public/FBLazyVector\"",
+					"\"${PODS_ROOT}/Headers/Public/FBReactNativeSpec\"",
+					"\"${PODS_ROOT}/Headers/Public/Firebase\"",
+					"\"${PODS_ROOT}/Headers/Public/FirebaseABTesting\"",
+					"\"${PODS_ROOT}/Headers/Public/FirebaseCore\"",
+					"\"${PODS_ROOT}/Headers/Public/FirebaseCoreDiagnostics\"",
+					"\"${PODS_ROOT}/Headers/Public/FirebaseInstallations\"",
+					"\"${PODS_ROOT}/Headers/Public/FirebaseInstanceID\"",
+					"\"${PODS_ROOT}/Headers/Public/FirebaseMessaging\"",
+					"\"${PODS_ROOT}/Headers/Public/FirebaseRemoteConfig\"",
+					"\"${PODS_ROOT}/Headers/Public/GTMAppAuth\"",
+					"\"${PODS_ROOT}/Headers/Public/GTMSessionFetcher\"",
+					"\"${PODS_ROOT}/Headers/Public/GoogleDataTransport\"",
+					"\"${PODS_ROOT}/Headers/Public/GoogleUtilities\"",
+					"\"${PODS_ROOT}/Headers/Public/Permission-LocationAlways\"",
+					"\"${PODS_ROOT}/Headers/Public/Permission-LocationWhenInUse\"",
+					"\"${PODS_ROOT}/Headers/Public/PersonalizedAdConsent\"",
+					"\"${PODS_ROOT}/Headers/Public/PromisesObjC\"",
+					"\"${PODS_ROOT}/Headers/Public/RCT-Folly\"",
+					"\"${PODS_ROOT}/Headers/Public/RCTRequired\"",
+					"\"${PODS_ROOT}/Headers/Public/RCTTypeSafety\"",
+					"\"${PODS_ROOT}/Headers/Public/RNAppleAuthentication\"",
+					"\"${PODS_ROOT}/Headers/Public/RNCAsyncStorage\"",
+					"\"${PODS_ROOT}/Headers/Public/RNCPushNotificationIOS\"",
+					"\"${PODS_ROOT}/Headers/Public/RNDeviceInfo\"",
+					"\"${PODS_ROOT}/Headers/Public/RNFBAdMob\"",
+					"\"${PODS_ROOT}/Headers/Public/RNFBAnalytics\"",
+					"\"${PODS_ROOT}/Headers/Public/RNFBApp\"",
+					"\"${PODS_ROOT}/Headers/Public/RNFBMessaging\"",
+					"\"${PODS_ROOT}/Headers/Public/RNFBRemoteConfig\"",
+					"\"${PODS_ROOT}/Headers/Public/RNGestureHandler\"",
+					"\"${PODS_ROOT}/Headers/Public/RNGoogleSignin\"",
+					"\"${PODS_ROOT}/Headers/Public/RNImageCropPicker\"",
+					"\"${PODS_ROOT}/Headers/Public/RNLocalize\"",
+					"\"${PODS_ROOT}/Headers/Public/RNPermissions\"",
+					"\"${PODS_ROOT}/Headers/Public/RNReanimated\"",
+					"\"${PODS_ROOT}/Headers/Public/RNSVG\"",
+					"\"${PODS_ROOT}/Headers/Public/RNVectorIcons\"",
+					"\"${PODS_ROOT}/Headers/Public/React-Core\"",
+					"\"${PODS_ROOT}/Headers/Public/React-RCTBlob\"",
+					"\"${PODS_ROOT}/Headers/Public/React-RCTText\"",
+					"\"${PODS_ROOT}/Headers/Public/React-callinvoker\"",
+					"\"${PODS_ROOT}/Headers/Public/React-cxxreact\"",
+					"\"${PODS_ROOT}/Headers/Public/React-jsi\"",
+					"\"${PODS_ROOT}/Headers/Public/React-jsiexecutor\"",
+					"\"${PODS_ROOT}/Headers/Public/React-jsinspector\"",
+					"\"${PODS_ROOT}/Headers/Public/React-perflogger\"",
+					"\"${PODS_ROOT}/Headers/Public/React-runtimeexecutor\"",
+					"\"${PODS_ROOT}/Headers/Public/ReactCommon\"",
+					"\"${PODS_ROOT}/Headers/Public/ReactNativeNavigation\"",
+					"\"${PODS_ROOT}/Headers/Public/TOCropViewController\"",
+					"\"${PODS_ROOT}/Headers/Public/Yoga\"",
+					"\"${PODS_ROOT}/Headers/Public/glog\"",
+					"\"${PODS_ROOT}/Headers/Public/jail-monkey\"",
+					"\"${PODS_ROOT}/Headers/Public/nanopb\"",
+					"\"${PODS_ROOT}/Headers/Public/react-native-fbsdk\"",
+					"\"${PODS_ROOT}/Headers/Public/react-native-geolocation\"",
+					"\"${PODS_ROOT}/Headers/Public/react-native-geolocation-service\"",
+					"\"${PODS_ROOT}/Headers/Public/react-native-slider\"",
+					"\"${PODS_ROOT}/Headers/Public/react-native-version-check\"",
+					"\"${PODS_ROOT}/Headers/Public/react-native-webview\"",
+					"\"${PODS_ROOT}/Headers/Public/toolbar-android\"",
+					"${PODS_ROOT}/Firebase/CoreOnly/Sources",
+					"\"${PODS_TARGET_SRCROOT}/Sources/FBLPromises/include\"",
+					"\"$(PODS_ROOT)/boost-for-react-native\"",
+					"\"${PODS_ROOT}/Headers/Public/FBSDKCoreKit/FBSDKCoreKit\\\"\n \"$(PODS_ROOT)/Headers/Private/React-Core\" \"${PODS_ROOT}/Headers/Public/Facebook-iOS-SDK/FacebookSDK\\\"",
+					"\"${PODS_ROOT}/Headers/Public/FBSDKCoreKit\\\"\n \"${PODS_ROOT}/Headers/Public/Facebook-iOS-SDK\\\"\n\"${PODS_ROOT}/Headers/Public/Facebook-iOS-SDK\\\"\n\"${PODS_ROOT}/Headers/Public/Facebook-iOS-SDK\\\"\n",
+				);
+				INFOPLIST_FILE = Climatempo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 6.0.75;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.mobmidia.climatempo;
+				PRODUCT_NAME = Climatempo;
+				SWIFT_OBJC_BRIDGING_HEADER = "Climatempo-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_WORKSPACE = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		7D3261C12460716000A20A8D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0CA9FEF0A0D902036F7F59C2 /* Pods-MDMNotificationService.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_ENTITLEMENTS = MDMNotificationService/MDMNotificationService.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 275;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = UA3EG2U32F;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				INFOPLIST_FILE = MDMNotificationService/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 6.0.75;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.mobmidia.climatempo.MDMNotificationService;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VALIDATE_WORKSPACE = YES;
+			};
+			name = Debug;
+		};
+		7D3261C22460716000A20A8D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 32150931775FEFD342EFADF7 /* Pods-MDMNotificationService.release.xcconfig */;
+			buildSettings = {
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_ENTITLEMENTS = MDMNotificationService/MDMNotificationService.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 275;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = UA3EG2U32F;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				INFOPLIST_FILE = MDMNotificationService/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 6.0.75;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.mobmidia.climatempo.MDMNotificationService;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_WORKSPACE = YES;
+			};
+			name = Release;
+		};
+		7D3261F224607DAC00A20A8D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A0167A1DEEE6B670CFC43E51 /* Pods-MDMNotificationContent.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_ENTITLEMENTS = MDMNotificationContent/MDMNotificationContent.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 275;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = UA3EG2U32F;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				INFOPLIST_FILE = MDMNotificationContent/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 6.0.75;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.mobmidia.climatempo.MDMNotificationContent;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VALIDATE_WORKSPACE = YES;
+			};
+			name = Debug;
+		};
+		7D3261F324607DAC00A20A8D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4E89D06E3E3EB4D001DD6518 /* Pods-MDMNotificationContent.release.xcconfig */;
+			buildSettings = {
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_ENTITLEMENTS = MDMNotificationContent/MDMNotificationContent.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 275;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = UA3EG2U32F;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				INFOPLIST_FILE = MDMNotificationContent/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 6.0.75;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.mobmidia.climatempo.MDMNotificationContent;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_WORKSPACE = YES;
+			};
+			name = Release;
+		};
+		7DE5686F23D876BA00D3DA35 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_ENTITLEMENTS = ForecastWidget/ForecastWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 275;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = UA3EG2U32F;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				INFOPLIST_FILE = ForecastWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 6.0.75;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.mobmidia.climatempo.ForecastWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VALIDATE_WORKSPACE = YES;
+			};
+			name = Debug;
+		};
+		7DE5687023D876BA00D3DA35 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_ENTITLEMENTS = ForecastWidget/ForecastWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 275;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = UA3EG2U32F;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				INFOPLIST_FILE = ForecastWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 6.0.75;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = br.com.mobmidia.climatempo.ForecastWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_WORKSPACE = YES;
+			};
+			name = Release;
+		};
+		83CBBA201A601CBA00E9B192 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		83CBBA211A601CBA00E9B192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "Climatempo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13B07F941A680F5B00A75B9A /* Debug */,
+				13B07F951A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7D3261C02460716000A20A8D /* Build configuration list for PBXNativeTarget "MDMNotificationService" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D3261C12460716000A20A8D /* Debug */,
+				7D3261C22460716000A20A8D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7D3261F124607DAC00A20A8D /* Build configuration list for PBXNativeTarget "MDMNotificationContent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D3261F224607DAC00A20A8D /* Debug */,
+				7D3261F324607DAC00A20A8D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7DE5687123D876BA00D3DA35 /* Build configuration list for PBXNativeTarget "ForecastWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7DE5686F23D876BA00D3DA35 /* Debug */,
+				7DE5687023D876BA00D3DA35 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "Climatempo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83CBBA201A601CBA00E9B192 /* Debug */,
+				83CBBA211A601CBA00E9B192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 83CBB9F71A601CBA00E9B192 /* Project object */;
+}

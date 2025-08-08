@@ -1,0 +1,60 @@
+fastlane_version "2.134.0"
+default_platform :android
+
+# ========================== ANDROID =========================
+platform :android do
+  desc "Deploy a new beta version to the Google Play Store"
+
+  lane :beta do
+    gradle(
+      task: "bundle",
+      build_type: "Release",
+      project_dir: "android/"
+    )
+    supply(
+      track: "beta",
+      aab: "android/app/build/outputs/bundle/release/app-release.aab",
+      skip_upload_apk: true
+    )
+  end
+end
+
+# ====================================== IOS ===================================
+platform :ios do
+  desc "Deploy a new beta version to the Apple Store"
+
+  ENV["bundle-app"] = "br.com.mobmidia.climatempo"
+  ENV["bundle-widget"] = "br.com.mobmidia.climatempo.ForecastWidget"
+  ENV["mdm-notification-service"] = "br.com.mobmidia.climatempo.MDMNotificationService"
+  ENV["mdm-notification-content"] = "br.com.mobmidia.climatempo.MDMNotificationContent"
+
+  ENV["FASTLANE_XCODE_LIST_TIMEOUT"] = "120"
+  ENV["schema"] = "Climatempo"
+  ENV["workspace"] = "ios/Climatempo.xcworkspace"
+
+  lane :beta do
+      match(
+        type: "appstore",
+        app_identifier: [
+          ENV["bundle-app"],
+          ENV["bundle-widget"],
+          ENV["mdm-notification-service"],
+          ENV["mdm-notification-content"]
+        ],
+        git_url: "git@bitbucket.org:climatempoteam/climatempo-principal-app-certificates.git"
+      )
+            
+      build_app(
+        workspace: ENV["workspace"],
+        scheme: ENV["schema"],
+        clean: true,
+        include_bitcode: true
+      )
+      
+      upload_to_testflight(
+        skip_submission: true,
+        skip_waiting_for_build_processing: true,
+        reject_build_waiting_for_review: true
+      )
+    end
+end

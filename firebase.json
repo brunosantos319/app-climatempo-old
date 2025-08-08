@@ -1,0 +1,7 @@
+{
+  "react-native": {
+    "admob_android_app_id": "ca-app-pub-9157898629942741~7542815552",
+    "admob_ios_app_id": "ca-app-pub-9157898629942741~7682416356",
+    "messaging_ios_auto_register_for_remote_messages": true
+  }
+}

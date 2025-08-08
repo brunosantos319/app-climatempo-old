@@ -1,0 +1,936 @@
+{
+  "pt_BR": [
+    {
+      "label":"Administração",
+      "value":1
+    },
+    {
+      "label":"Administração Pública",
+      "value":2
+    },
+    {
+      "label":"Agronegócios e Agropecuária",
+      "value":3
+    },
+    {
+      "label":"Ciências Aeronáuticas",
+      "value":4
+    },
+    {
+      "label":"Ciências Atuariais",
+      "value":5
+    },
+    {
+      "label":"Ciências Contábeis",
+      "value":6
+    },
+    {
+      "label":"Ciências Econômicas",
+      "value":7
+    },
+    {
+      "label":"Comércio Exterior",
+      "value":8
+    },
+    {
+      "label":"Defesa e Gestão Estratégica Internacional",
+      "value":9
+    },
+    {
+      "label":"Gastronomia",
+      "value":10
+    },
+    {
+      "label":"Gestão Comercial",
+      "value":11
+    },
+    {
+      "label":"Gestão de Recursos Humanos",
+      "value":12
+    },
+    {
+      "label":"Gestão de Segurança Privada",
+      "value":13
+    },
+    {
+      "label":"Gestão de Seguros",
+      "value":14
+    },
+    {
+      "label":"Gestão de Turismo",
+      "value":15
+    },
+    {
+      "label":"Gestão Financeira",
+      "value":16
+    },
+    {
+      "label":"Gestão Pública",
+      "value":17
+    },
+    {
+      "label":"Hotelaria",
+      "value":18
+    },
+    {
+      "label":"Logística",
+      "value":19
+    },
+    {
+      "label":"Marketing",
+      "value":20
+    },
+    {
+      "label":"Negócios Imobiliários",
+      "value":21
+    },
+    {
+      "label":"Pilotagem Profissional de Aeronaves",
+      "value":22
+    },
+    {
+      "label":"Processos Gerenciais",
+      "value":23
+    },
+    {
+      "label":"Segurança Pública",
+      "value":24
+    },
+    {
+      "label":"Turismo",
+      "value":25
+    },
+    {
+      "label":"Animação",
+      "value":26
+    },
+    {
+      "label":"Arquitetura e Urbanismo",
+      "value":27
+    },
+    {
+      "label":"Artes Visuais",
+      "value":28
+    },
+    {
+      "label":"Comunicação das Artes do Corpo",
+      "value":29
+    },
+    {
+      "label":"Conservação e Restauro",
+      "value":30
+    },
+    {
+      "label":"Dança",
+      "value":31
+    },
+    {
+      "label":"Design",
+      "value":32
+    },
+    {
+      "label":"Design de Games",
+      "value":33
+    },
+    {
+      "label":"Design de Interiores",
+      "value":34
+    },
+    {
+      "label":"Design de Moda",
+      "value":35
+    },
+    {
+      "label":"Fotografia",
+      "value":36
+    },
+    {
+      "label":"História da Arte",
+      "value":37
+    },
+    {
+      "label":"Jogos Digitais",
+      "value":38
+    },
+    {
+      "label":"Luteria",
+      "value":39
+    },
+    {
+      "label":"Música",
+      "value":40
+    },
+    {
+      "label":"Produção Cênica",
+      "value":41
+    },
+    {
+      "label":"Produção Fonográfica",
+      "value":42
+    },
+    {
+      "label":"Teatro",
+      "value":43
+    },
+    {
+      "label":"Agroecologia",
+      "value":44
+    },
+    {
+      "label":"Agronomia",
+      "value":45
+    },
+    {
+      "label":"Alimentos",
+      "value":46
+    },
+    {
+      "label":"Biocombustíveis",
+      "value":47
+    },
+    {
+      "label":"Biotecnologia",
+      "value":48
+    },
+    {
+      "label":"Biotecnologia e Bioquímica",
+      "value":49
+    },
+    {
+      "label":"Ciência e Tecnologia de Alimentos",
+      "value":50
+    },
+    {
+      "label":"Ciências Agrárias",
+      "value":51
+    },
+    {
+      "label":"Ciências Biológicas",
+      "value":52
+    },
+    {
+      "label":"Ciências Naturais e Exatas",
+      "value":53
+    },
+    {
+      "label":"Ecologia",
+      "value":54
+    },
+    {
+      "label":"Geofísica",
+      "value":55
+    },
+    {
+      "label":"Geologia",
+      "value":56
+    },
+    {
+      "label":"Gestão Ambiental",
+      "value":57
+    },
+    {
+      "label":"Medicina Veterinária",
+      "value":58
+    },
+    {
+      "label":"Meteorologia",
+      "value":59
+    },
+    {
+      "label":"Oceanografia",
+      "value":60
+    },
+    {
+      "label":"Produção de Bebidas",
+      "value":61
+    },
+    {
+      "label":"Produção Sucroalcooleira",
+      "value":62
+    },
+    {
+      "label":"Rochas Ornamentais",
+      "value":63
+    },
+    {
+      "label":"Zootecnia",
+      "value":64
+    },
+    {
+      "label":"Análise e Desenvolvimento de Sistemas",
+      "value":65
+    },
+    {
+      "label":"Astronomia",
+      "value":66
+    },
+    {
+      "label":"Banco de Dados",
+      "value":67
+    },
+    {
+      "label":"Ciência da Computação",
+      "value":68
+    },
+    {
+      "label":"Ciência e Tecnologia",
+      "value":69
+    },
+    {
+      "label":"Computação",
+      "value":70
+    },
+    {
+      "label":"Estatística",
+      "value":71
+    },
+    {
+      "label":"Física",
+      "value":72
+    },
+    {
+      "label":"Gestão da Tecnologia da Informação",
+      "value":73
+    },
+    {
+      "label":"Informática Biomédica",
+      "value":74
+    },
+    {
+      "label":"Matemática",
+      "value":75
+    },
+    {
+      "label":"Nanotecnologia",
+      "value":76
+    },
+    {
+      "label":"Química",
+      "value":77
+    },
+    {
+      "label":"Redes de Computadores",
+      "value":78
+    },
+    {
+      "label":"Segurança da Informação",
+      "value":79
+    },
+    {
+      "label":"Sistemas de Informação",
+      "value":80
+    },
+    {
+      "label":"Sistemas para Internet",
+      "value":81
+    },
+    {
+      "label":"Arqueologia",
+      "value":82
+    },
+    {
+      "label":"Ciências do Consumo",
+      "value":83
+    },
+    {
+      "label":"Ciências Humanas",
+      "value":84
+    },
+    {
+      "label":"Ciências Sociais",
+      "value":85
+    },
+    {
+      "label":"Cooperativismo",
+      "value":86
+    },
+    {
+      "label":"Direito",
+      "value":87
+    },
+    {
+      "label":"Escrita Criativa",
+      "value":88
+    },
+    {
+      "label":"Estudos de Gênero e Diversidade",
+      "value":89
+    },
+    {
+      "label":"Filosofia",
+      "value":90
+    },
+    {
+      "label":"Geografia",
+      "value":91
+    },
+    {
+      "label":"Gestão de Cooperativas",
+      "value":92
+    },
+    {
+      "label":"História",
+      "value":93
+    },
+    {
+      "label":"Letras",
+      "value":94
+    },
+    {
+      "label":"Libras",
+      "value":95
+    },
+    {
+      "label":"Linguística",
+      "value":96
+    },
+    {
+      "label":"Museologia",
+      "value":97
+    },
+    {
+      "label":"Pedagogia",
+      "value":98
+    },
+    {
+      "label":"Psicopedagogia",
+      "value":99
+    },
+    {
+      "label":"Relações Internacionais",
+      "value":100
+    },
+    {
+      "label":"Serviço Social",
+      "value":101
+    },
+    {
+      "label":"Serviços Judiciários e Notariais",
+      "value":102
+    },
+    {
+      "label":"Teologia",
+      "value":103
+    },
+    {
+      "label":"Tradutor e Intérprete",
+      "value":104
+    },
+    {
+      "label":"Arquivologia",
+      "value":105
+    },
+    {
+      "label":"Biblioteconomia",
+      "value":106
+    },
+    {
+      "label":"Cinema e Audiovisual",
+      "value":107
+    },
+    {
+      "label":"Comunicação em Mídias Digitais",
+      "value":108
+    },
+    {
+      "label":"Comunicação Institucional",
+      "value":109
+    },
+    {
+      "label":"Comunicação Organizacional",
+      "value":110
+    },
+    {
+      "label":"Educomunicação",
+      "value":111
+    },
+    {
+      "label":"Estudos de Mídia",
+      "value":112
+    },
+    {
+      "label":"Eventos",
+      "value":113
+    },
+    {
+      "label":"Gestão da Informação",
+      "value":114
+    },
+    {
+      "label":"Jornalismo",
+      "value":115
+    },
+    {
+      "label":"Produção Audiovisual",
+      "value":116
+    },
+    {
+      "label":"Produção Cultural",
+      "value":117
+    },
+    {
+      "label":"Produção Editorial",
+      "value":118
+    },
+    {
+      "label":"Produção Multimídia",
+      "value":119
+    },
+    {
+      "label":"Produção Publicitária",
+      "value":120
+    },
+    {
+      "label":"Publicidade e Propaganda",
+      "value":121
+    },
+    {
+      "label":"Rádio, TV e Internet",
+      "value":122
+    },
+    {
+      "label":"Relações Públicas",
+      "value":123
+    },
+    {
+      "label":"Secretariado",
+      "value":124
+    },
+    {
+      "label":"Secretariado Executivo",
+      "value":125
+    },
+    {
+      "label":"Agrimensura",
+      "value":126
+    },
+    {
+      "label":"Aquicultura",
+      "value":127
+    },
+    {
+      "label":"Automação Industrial",
+      "value":128
+    },
+    {
+      "label":"Construção Civil",
+      "value":129
+    },
+    {
+      "label":"Construção Naval",
+      "value":130
+    },
+    {
+      "label":"Eletrônica Industrial",
+      "value":131
+    },
+    {
+      "label":"Eletrotécnica Industrial",
+      "value":132
+    },
+    {
+      "label":"Energias Renováveis",
+      "value":133
+    },
+    {
+      "label":"Engenharia Acústica",
+      "value":134
+    },
+    {
+      "label":"Engenharia Aeronáutica",
+      "value":135
+    },
+    {
+      "label":"Engenharia Agrícola",
+      "value":136
+    },
+    {
+      "label":"Engenharia Ambiental e Sanitária",
+      "value":137
+    },
+    {
+      "label":"Engenharia Biomédica",
+      "value":138
+    },
+    {
+      "label":"Engenharia Bioquímica, de Bioprocessos e Biotecnologia",
+      "value":139
+    },
+    {
+      "label":"Engenharia Cartográfica e de Agrimensura",
+      "value":140
+    },
+    {
+      "label":"Engenharia Civil",
+      "value":141
+    },
+    {
+      "label":"Engenharia da Computação",
+      "value":142
+    },
+    {
+      "label":"Engenharia de Alimentos",
+      "value":143
+    },
+    {
+      "label":"Engenharia de Biossistemas",
+      "value":144
+    },
+    {
+      "label":"Engenharia de Controle e Automação",
+      "value":145
+    },
+    {
+      "label":"Engenharia de Energia",
+      "value":146
+    },
+    {
+      "label":"Engenharia de Inovação",
+      "value":147
+    },
+    {
+      "label":"Engenharia de Materiais",
+      "value":148
+    },
+    {
+      "label":"Engenharia de Minas",
+      "value":149
+    },
+    {
+      "label":"Engenharia de Pesca",
+      "value":150
+    },
+    {
+      "label":"Engenharia de Petróleo",
+      "value":151
+    },
+    {
+      "label":"Engenharia de Produção",
+      "value":152
+    },
+    {
+      "label":"Engenharia de Segurança no Trabalho",
+      "value":153
+    },
+    {
+      "label":"Engenharia de Sistemas",
+      "value":154
+    },
+    {
+      "label":"Engenharia de Software",
+      "value":155
+    },
+    {
+      "label":"Engenharia de Telecomunicações",
+      "value":156
+    },
+    {
+      "label":"Engenharia de Transporte e da Mobilidade",
+      "value":157
+    },
+    {
+      "label":"Engenharia Elétrica",
+      "value":158
+    },
+    {
+      "label":"Engenharia Eletrônica",
+      "value":159
+    },
+    {
+      "label":"Engenharia Física",
+      "value":160
+    },
+    {
+      "label":"Engenharia Florestal",
+      "value":161
+    },
+    {
+      "label":"Engenharia Hídrica",
+      "value":162
+    },
+    {
+      "label":"Engenharia Industrial Madeireira",
+      "value":163
+    },
+    {
+      "label":"Engenharia Mecânica",
+      "value":164
+    },
+    {
+      "label":"Engenharia Mecatrônica",
+      "value":165
+    },
+    {
+      "label":"Engenharia Metalúrgica",
+      "value":166
+    },
+    {
+      "label":"Engenharia Naval",
+      "value":167
+    },
+    {
+      "label":"Engenharia Nuclear",
+      "value":168
+    },
+    {
+      "label":"Engenharia Química",
+      "value":169
+    },
+    {
+      "label":"Engenharia Têxtil",
+      "value":170
+    },
+    {
+      "label":"Fabricação Mecânica",
+      "value":171
+    },
+    {
+      "label":"Geoprocessamento",
+      "value":172
+    },
+    {
+      "label":"Gestão da Produção Industrial",
+      "value":173
+    },
+    {
+      "label":"Gestão da Qualidade",
+      "value":174
+    },
+    {
+      "label":"Irrigação e Drenagem",
+      "value":175
+    },
+    {
+      "label":"Manutenção de Aeronaves",
+      "value":176
+    },
+    {
+      "label":"Manutenção Industrial (T/L)",
+      "value":177
+    },
+    {
+      "label":"Materiais",
+      "value":178
+    },
+    {
+      "label":"Mecatrônica Industrial",
+      "value":179
+    },
+    {
+      "label":"Mineração",
+      "value":180
+    },
+    {
+      "label":"Papel e Celulose",
+      "value":181
+    },
+    {
+      "label":"Petróleo e Gás",
+      "value":182
+    },
+    {
+      "label":"Processos Metalúrgicos",
+      "value":183
+    },
+    {
+      "label":"Processos Químicos",
+      "value":184
+    },
+    {
+      "label":"Produção Têxtil",
+      "value":185
+    },
+    {
+      "label":"Saneamento Ambiental",
+      "value":186
+    },
+    {
+      "label":"Segurança no Trabalho",
+      "value":187
+    },
+    {
+      "label":"Silvicultura",
+      "value":188
+    },
+    {
+      "label":"Sistemas Biomédicos",
+      "value":189
+    },
+    {
+      "label":"Sistemas de Telecomunicações",
+      "value":190
+    },
+    {
+      "label":"Sistemas Elétricos",
+      "value":191
+    },
+    {
+      "label":"Sistemas Embarcados",
+      "value":192
+    },
+    {
+      "label":"Transporte",
+      "value":193
+    },
+    {
+      "label":"Artes",
+      "value":194
+    },
+    {
+      "label":"Biossistemas",
+      "value":195
+    },
+    {
+      "label":"Ciência da Terra",
+      "value":196
+    },
+    {
+      "label":"Ciência e Economia",
+      "value":197
+    },
+    {
+      "label":"Ciência e Tecnologia",
+      "value":198
+    },
+    {
+      "label":"Ciência e Tecnologia das Águas/do Mar",
+      "value":199
+    },
+    {
+      "label":"Ciências Agrárias",
+      "value":200
+    },
+    {
+      "label":"Ciências da Natureza e suas Tecnologias",
+      "value":201
+    },
+    {
+      "label":"Cultura, Linguagens e Tecnologias Aplicadas",
+      "value":202
+    },
+    {
+      "label":"Energia e Sustentabilidade",
+      "value":203
+    },
+    {
+      "label":"Humanidades",
+      "value":204
+    },
+    {
+      "label":"Linguagens e Códigos e suas Tecnologias",
+      "value":205
+    },
+    {
+      "label":"Matemática  e Computação e suas Tecnologias",
+      "value":206
+    },
+    {
+      "label":"Saúde",
+      "value":207
+    },
+    {
+      "label":"Tecnologia da Informação",
+      "value":208
+    },
+    {
+      "label":"Biomedicina",
+      "value":209
+    },
+    {
+      "label":"Educação Física",
+      "value":210
+    },
+    {
+      "label":"Enfermagem",
+      "value":211
+    },
+    {
+      "label":"Esporte",
+      "value":212
+    },
+    {
+      "label":"Estética e Cosmética",
+      "value":213
+    },
+    {
+      "label":"Farmácia",
+      "value":214
+    },
+    {
+      "label":"Fisioterapia",
+      "value":215
+    },
+    {
+      "label":"Fonoaudiologia",
+      "value":216
+    },
+    {
+      "label":"Gerontologia",
+      "value":217
+    },
+    {
+      "label":"Gestão Desportiva e de Lazer",
+      "value":218
+    },
+    {
+      "label":"Gestão em Saúde",
+      "value":219
+    },
+    {
+      "label":"Gestão Hospitalar",
+      "value":220
+    },
+    {
+      "label":"Medicina",
+      "value":221
+    },
+    {
+      "label":"Musicoterapia",
+      "value":222
+    },
+    {
+      "label":"Naturologia",
+      "value":223
+    },
+    {
+      "label":"Nutrição",
+      "value":224
+    },
+    {
+      "label":"Obstetrícia",
+      "value":225
+    },
+    {
+      "label":"Odontologia",
+      "value":226
+    },
+    {
+      "label":"Oftálmica",
+      "value":227
+    },
+    {
+      "label":"Optometria",
+      "value":228
+    },
+    {
+      "label":"Psicologia",
+      "value":229
+    },
+    {
+      "label":"Quiropraxia",
+      "value":230
+    },
+    {
+      "label":"Radiologia",
+      "value":231
+    },
+    {
+      "label":"Saúde Coletiva",
+      "value":232
+    },
+    {
+      "label":"Terapia Ocupacional",
+      "value":233
+    }
+  ]
+}

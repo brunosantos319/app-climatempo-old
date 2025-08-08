@@ -1,0 +1,2 @@
+git_url("git@bitbucket.org:climatempoteam/climatempo-principal-app-certificates.git")
+type("appstore")

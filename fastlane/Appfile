@@ -1,0 +1,10 @@
+# ======================== ANDROID ==========================
+json_key_file "android/app/climatempo-app-credentials.json"
+package_name "com.mobimidia.climaTempo"
+
+# ========================== IOS =============================
+app_identifier "br.com.mobmidia.climatempo" # The bundle identifier of your app
+apple_id "mobile@climatempo.com.br" # Your Apple email address
+
+itc_team_id "2085515" # iTunes Connect Team ID
+team_id "UA3EG2U32F" # Developer Portal Team ID

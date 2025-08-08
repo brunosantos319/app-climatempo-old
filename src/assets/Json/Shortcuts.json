@@ -1,0 +1,52 @@
+{
+  "all": [
+    {
+      "vector": "Temperature",
+      "text": "Temperatura",
+      "value": "#forecast:temperature"
+    },
+    {
+      "vector": "Rain",
+      "text": "Chuva",
+      "value": "#forecast:rain"
+    },
+    {
+      "vector": "Wind",
+      "text": "Vento",
+      "value": "#forecast:wind"
+    },
+    {
+      "vector": "Humidity",
+      "text": "Umidade",
+      "value": "#forecast:humidity"
+    },
+    {
+      "vector": "Pressure",
+      "text": "Pressão",
+      "value": "#forecast:pressure"
+    },
+    {
+      "vector": "Satelite",
+      "text": "Satélite",
+      "value": "#weatherNow"
+    }
+  ],
+
+  "default": [
+    {
+      "vector": "Temperature",
+      "text": "Temperatura",
+      "value": "#forecast:temperature"
+    },
+    {
+      "vector": "Rain",
+      "text": "Chuva",
+      "value": "#forecast:rain"
+    },
+    {
+      "vector": "Wind",
+      "text": "Vento",
+      "value": "#forecast:wind"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Climatempo</string>
+    <string name="facebook_app_id">181349075940707</string>
+    <string name="facebook_client_token">0aab94b67569ce0ee857aba834583e09</string>
+    <string name="fb_login_protocol_scheme">fb181349075940707</string>
+    <string name="default_notification_channel_id">Common</string>
+    <string name="hands_app_id">FlSR90ngDeB9+iImy/MZpj+EaXQvf04NuwEqa9PQti58qfXCrbH1q+LYCh+USDi3y7wlcH7Y4EtbNdfKwL0hasb0xT2azI0hRzhXv+cA8Vk9jBuxhnbHtr/cLVHjf3GCsdufqHXhfmUUCGmFrTy+ycU4B9P2BsbYknZEXP6UTibWsM2YlAgDIfD18cKPtziNNJw98rLO2LyI77TNKUb04MGS/46E6Xg7qbeTerVcHfwv4EwT+zeJL1U9JNz/G/0bYpuoMmro+sypL962TRKg3MsM2k3KBAJYvEVL6ZRIsvgyaJoE/jGRd87PVkk9TwuWR8GXNZ3xo/KOFUt/0idFaA==</string>
+
+    <!-- Widget -->
+    <string name="add_widget">Add widget</string>
+    <string name="widget_update_data">Atualizando dados de previsão</string>
+    <string name="widget_without_permission">Sem permissão para acessar GPS</string>
+    <string name="widget_location_fail">Não foi possível encontrar sua localização</string>
+    <string name="widget_now"> Agora</string>
+    <string name="appwidget_text">EXAMPLE</string>
+    <string name="configure">Configure</string>
+
+</resources>

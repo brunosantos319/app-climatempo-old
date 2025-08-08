@@ -1,0 +1,43 @@
+platform :ios, '11.0'
+
+require_relative '../node_modules/react-native/scripts/react_native_pods'
+require_relative '../node_modules/@react-native-community/cli-platform-ios/native_modules'
+
+install! 'cocoapods', :deterministic_uuids => false
+
+# Pods for Climatempo
+target 'Climatempo' do
+  config = use_native_modules!
+  use_react_native!(:path => config["reactNativePath"])
+  
+  permissions_path = '../node_modules/react-native-permissions/ios'
+  pod 'Permission-AppTrackingTransparency', :path => "#{permissions_path}/AppTrackingTransparency"
+  pod 'Permission-LocationAlways', :path => "#{permissions_path}/LocationAlways"
+  pod 'Permission-LocationWhenInUse', :path => "#{permissions_path}/LocationWhenInUse"
+
+  # Google Ads identifier support
+  pod 'GoogleIDFASupport', '~> 3.14.0'
+
+  # Google Mobile Ads SDK
+  pod 'Google-Mobile-Ads-SDK'
+  
+  # Linear gradient
+  pod 'BVLinearGradient', :path => '../node_modules/react-native-linear-gradient'
+
+  # Hands bundle SDK
+  pod 'MDMGeoBehavior', '~> 3.7.0'
+  pod 'MDMNotification', '~> 3.7.0'
+  pod 'MDMAppBehavior', '~> 3.7.0'
+  
+  use_native_modules!
+end
+
+# Hands notification service dependencies
+target 'MDMNotificationService' do
+    pod 'MDMNotification', '~> 3.7.0'
+end
+
+# Hands content dependencies
+target 'MDMNotificationContent' do
+    pod 'MDMNotification', '~> 3.7.0'
+end

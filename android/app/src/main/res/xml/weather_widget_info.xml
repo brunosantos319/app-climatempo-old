@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:configure="com.mobimidia.climaTempo.widget.ConfigureWidgetActivity"
+    android:initialKeyguardLayout="@layout/weather_widget"
+    android:initialLayout="@layout/weather_widget"
+    android:minHeight="55dp"
+    android:minWidth="320dp"
+    android:minResizeWidth="250dp"
+    android:previewImage="@drawable/example_app_widget"
+    android:updatePeriodMillis="1800000"
+    android:widgetCategory="home_screen" />

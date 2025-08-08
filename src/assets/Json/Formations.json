@@ -1,0 +1,36 @@
+{
+  "pt_BR": [
+    {
+      "label":"Fundamental incompleto",
+      "value": 1
+    },
+    {
+      "label":"Fundamental completo",
+      "value": 2
+    },
+    {
+      "label":"Médio incompleto",
+      "value": 3
+    },
+    {
+      "label":"Médio completo",
+      "value": 4
+    },
+    {
+      "label":"Superior incompleta",
+      "value": 5
+    },
+    {
+      "label":"Superior completo",
+      "value": 6
+    },
+    {
+      "label":"Pós-graduação (lato sensu)",
+      "value": 7
+    },
+    {
+      "label":"Pós-graduação (stricto sensu)",
+      "value": 8
+    }
+  ]
+}

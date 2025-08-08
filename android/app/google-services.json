@@ -1,0 +1,170 @@
+{
+  "project_info": {
+    "project_number": "295428788496",
+    "firebase_url": "https://climatempo-lite.firebaseio.com",
+    "project_id": "climatempo-lite",
+    "storage_bucket": "climatempo-lite.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:295428788496:android:48d0ffe04c6ca85f",
+        "android_client_info": {
+          "package_name": "com.climatempolite"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "295428788496-sejcg906ge9np3gdrpj8qhmah1a0cap2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.climatempolite",
+            "certificate_hash": "927054607f46bb8f0be83e346194140e7856c80c"
+          }
+        },
+        {
+          "client_id": "295428788496-k3onhvoq8ak7vh6g9frf7jugahtoigos.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.climatempolite",
+            "certificate_hash": "f487730756bd88769317f908607476f4726c2ce8"
+          }
+        },
+        {
+          "client_id": "295428788496-1s68a0qj2trupr1q0vm9vb1ktn6u4idu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCV5teIcgtfo8kKfenqHq0bRcXiWI0Vlyg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "295428788496-om7qsjj2t7tu84as1nqh8qn1kmkc7go4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "295428788496-qtse1o457ca15hgfu0l5bbtso8qp4uuv.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "br.com.mobmidia.climatempo",
+                "app_store_id": "407856257"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:295428788496:android:75bd7de1a9850b9f",
+        "android_client_info": {
+          "package_name": "com.mobimidia.climaTempo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "295428788496-eu4u9un5966piujjprmdnd5bgvq7mgoe.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mobimidia.climaTempo",
+            "certificate_hash": "9d0f557d3341e83f72613f078ce016dc6c08cb80"
+          }
+        },
+        {
+          "client_id": "295428788496-t0f6l86vk40ouhd4h15ql10bv2j3um2u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mobimidia.climaTempo",
+            "certificate_hash": "2309c99d03203519a8575d05cf70210164c4c0d0"
+          }
+        },
+        {
+          "client_id": "295428788496-1s68a0qj2trupr1q0vm9vb1ktn6u4idu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCV5teIcgtfo8kKfenqHq0bRcXiWI0Vlyg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "295428788496-om7qsjj2t7tu84as1nqh8qn1kmkc7go4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "295428788496-qtse1o457ca15hgfu0l5bbtso8qp4uuv.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "br.com.mobmidia.climatempo",
+                "app_store_id": "407856257"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:295428788496:android:b5267b1c477219b9",
+        "android_client_info": {
+          "package_name": "com.pedagua"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "295428788496-lihfvl7vdm0njvmb6cfmnojgtmkb5ekv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pedagua",
+            "certificate_hash": "6bc2567b48158e612a27cf626089321d41051d2b"
+          }
+        },
+        {
+          "client_id": "295428788496-vlkdfds3fba0vv5rljjflh5encmgkc7h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pedagua",
+            "certificate_hash": "f487730756bd88769317f908607476f4726c2ce8"
+          }
+        },
+        {
+          "client_id": "295428788496-1s68a0qj2trupr1q0vm9vb1ktn6u4idu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCV5teIcgtfo8kKfenqHq0bRcXiWI0Vlyg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "295428788496-om7qsjj2t7tu84as1nqh8qn1kmkc7go4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "295428788496-qtse1o457ca15hgfu0l5bbtso8qp4uuv.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "br.com.mobmidia.climatempo",
+                "app_store_id": "407856257"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
